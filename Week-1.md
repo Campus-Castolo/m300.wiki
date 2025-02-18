@@ -12,5 +12,17 @@ task list given by the teacher
 | Mandatory aspects for the project      | Refer to the competency matrix for required elements            | Ensure alignment with learning objectives          | 💡      |
 | Use-case with practical benefit        | Define a use case that has real-world applications              | Focus on practical utility and problem-solving     | 💡     |
 
+---
+
+## Daily log - 18.02.2025
+The Daily activities of Tuesday 18.02.2025
+
+### Daily log - summary
+Today, I have learnt nothing of substance.
+I have setup my Github repository by using a `script` that uses a `github token` to automatically setup a repository with the name of my choosing under the appropriate user or organization.
+I have meticilously revised my repository which is based of a template repository and linked it in the link list provided by the teacher.
+I have begun drafting an initial idea what I want to do for the project but I'm still unsure what I'll choose eventually, also taking the appropriate steps to ensure that milestones of the project are in accordance with the competency matrix.
+
+
 
 
