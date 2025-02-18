@@ -1,4 +1,8 @@
 # Week 1 - 17.02.2025 - 23.02.2025
+Tasks and experiences gained from week 1, spanning from the 17.02 till the 23.02.2025
+
+## Task list
+task list given by the teacher
 
 Task | Description | Notes
 -- | -- | --
