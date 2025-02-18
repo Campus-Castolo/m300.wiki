@@ -1,12 +1,6 @@
 # Weekly Logs
 
-## Navigation
-
-### [To main](https://github.com/Campus-Castolo/m300)
-Back home
-
-### [Weekly Logs](https://github.com/Campus-Castolo/m300/wiki/weekly-logs)
-a place where weekly logs are entered and the individual days worked
+---
 
 ## Weekly log entries
 
@@ -20,3 +14,12 @@ a place where weekly logs are entered and the individual days worked
 ### [Week 8](https://github.com/Rayleeigh/m300/wiki/week-8)
 ### [Week 9](https://github.com/Rayleeigh/m300/wiki/week-9)
 ### [Week 10](https://github.com/Rayleeigh/m300/wiki/week-10)
+
+---
+## Navigation
+
+### [To main](https://github.com/Campus-Castolo/m300)
+Back home
+
+### [Weekly Logs](https://github.com/Campus-Castolo/m300/wiki/weekly-logs)
+a place where weekly logs are entered and the individual days worked
