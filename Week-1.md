@@ -118,7 +118,6 @@ Also theory is just repetition that will also not be documented
 | Mandatory aspects for the project      | Refer to the competency matrix for required elements            | Ensure alignment with learning objectives          | 💡      | 18.02.2025 | ---            | 4 hrs        |
 | Use-case with practical benefit        | Define a use case that has real-world applications              | Focus on practical utility and problem-solving     | 💡     | 18.02.2025  | ---            | 4 hrs        |
 | Doing a simple practical exercise      | Complete a hands-on task to apply learned concepts              | Helps reinforce learning through practice         | ❌    | 18.02.2025  | ---         | 2 hrs        |
-| Repeating theory (Cloud)               | Review and consolidate cloud computing concepts                 | Strengthen foundational knowledge                 | ❌   | 18.02.2025  | ---            | 3 hrs        |
 
 ### Daily log 19.02.2025 - Summary
 
