@@ -102,3 +102,6 @@ No problems have occured on my end
 None, due to lack of new things to learn. Will start 1st pratical Exercise tomorrow
 Also theory is just repetition that will also not be documented
 
+---
+
+
