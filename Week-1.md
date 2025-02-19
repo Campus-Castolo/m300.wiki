@@ -18,7 +18,7 @@ task list given by the teacher
 The Daily activities of Tuesday 18.02.2025
 
 ### Daily log 18.02.2025 - summary
-Today, I have learnt nothing of new, i just went over the the basics again.
+I am not going to sugarcoat it or lie today, I have learnt nothing new or something of substance, I just went over the the basics again.
 I have setup my Github repository by using a `script` that uses a `github token` to automatically setup a repository with the name of my choosing under the appropriate user or organization.
 I have meticilously revised my repository which is based of a template repository and linked it in the link list provided by the teacher.
 I have begun drafting an initial idea what I want to do for the project but I'm still unsure what I'll choose eventually, also taking the appropriate steps to ensure that milestones of the project are in accordance with the [competency matrix](https://gitlab.com/ch-tbz-it/Stud/m300/m300-bivo2021/-/blob/main/Kompetenzmatrix.md).
@@ -82,5 +82,10 @@ create_github_repo "$github_token" "$repo_name" "$create_in"
 No problems have occured on my end
 
 ### Daily log 18.02.2025 - Used ressources
-- [AWS Learner Lab]()
+- [AWS Learner Lab](https://us-east-1.console.aws.amazon.com/console/home?region=us-east-1#)
+- [Competency Matrix](https://gitlab.com/ch-tbz-it/Stud/m300/m300-bivo2021/-/blob/main/Kompetenzmatrix.md)
+
+### Daily log 18.02.2025 - Exercises
+None, due to lack of new things to learn. Will start 1st pratical Exercise tomorrow
+
 
