@@ -11,7 +11,7 @@ Tasks and experiences gained from week 1, spanning from the 17.02 till the 23.02
 | Mandatory aspects for the project      | Refer to the competency matrix for required elements            | Ensure alignment with learning objectives          | 💡      | 18.02.2025 | ---            | 4 hrs        |
 | Use-case with practical benefit        | Define a use case that has real-world applications              | Focus on practical utility and problem-solving     | 💡     | 18.02.2025  | ---            | 4 hrs        |
 | Doing a simple practical exercise      | Complete a hands-on task to apply learned concepts              | Helps reinforce learning through practice         | ❌    | 18.02.2025  | ---         | 2 hrs        |
-| Repeating theory (Cloud)               | Review and consolidate cloud computing concepts                 | Strengthen foundational knowledge                 | ❌   | 18.02.2025  | ---            | 3 hrs        |
+| Repeating theory (Cloud)               | Review and consolidate cloud computing concepts                 | Strengthen foundational knowledge                 | ✅   | 18.02.2025  | 18.02.2025           | 3 hrs        |
 
 <h6>Task 3 to 6 are one task however for better readability it is split up into the three categories</h6>
 
@@ -25,6 +25,7 @@ The Daily activities of Tuesday 18.02.2025
 |----------------------------------------|------------------------------------------------------------------|---------------------------------------------------|--------|------------|----------------|--------------|
 | Set up own learning environment        | Configure a personalized workspace for development and learning | Ensure all necessary tools and software are installed | ✅   | 18.02.2025  | 18.02.2025      | 0.5 hrs        |
 | Add repository link to link list       | Include the repository URL in the designated list                | Keep the list organized for easy access           | ✅      | 18.02.2025  | 18.02.2025      | 0.1 hr         |
+| Repeating theory (Cloud)               | Review and consolidate cloud computing concepts                 | Strengthen foundational knowledge                 | ✅   | 18.02.2025  | 18.02.2025           | 3 hrs        |
 | Develop and document first project idea | Brainstorm an initial project concept and document key aspects  | Consider feasibility and technical requirements    | 💡      | 18.02.2025  | ---            | 4 hrs        |
 | Mandatory aspects for the project      | Refer to the competency matrix for required elements            | Ensure alignment with learning objectives          | 💡      | 18.02.2025 | ---            | 4 hrs        |
 | Use-case with practical benefit        | Define a use case that has real-world applications              | Focus on practical utility and problem-solving     | 💡     | 18.02.2025  | ---            | 4 hrs        |
@@ -38,6 +39,7 @@ I have begun drafting an initial idea what I want to do for the project but I'm 
 
 ### Daily log 18.02.2025 - Daily Results
 The script I used for creating the GitHub Repository based of the Template Repository, click on details for more. The Outcome is this Repository inkl. Wiki, mind you that this is only the actual part of the script that does the main function.
+But to see my repetition material I used here is the link to it [📃Repetition Document #1](https://github.com/Campus-Castolo/m169/wiki/Theory) and [📃Repetition Document #2](https://github.com/Campus-Castolo/m346) these are things from previous modules I deem necessary to refresh
 
 <summary>
 <details>
@@ -97,6 +99,8 @@ No problems have occured on my end
 ### Daily log 18.02.2025 - Used ressources
 - [AWS Learner Lab](https://us-east-1.console.aws.amazon.com/console/home?region=us-east-1#)
 - [Competency Matrix](https://github.com/Campus-Castolo/m300/blob/main/Files/competency-matrix.md)
+- [📃Repetition Document #1](https://github.com/Campus-Castolo/m169/wiki/Theory)
+- [📃Repetition Document #2](https://github.com/Campus-Castolo/m346)
 
 ### Daily log 18.02.2025 - Exercises
 None, due to lack of new things to learn. Will start 1st pratical Exercise tomorrow
@@ -104,4 +108,27 @@ Also theory is just repetition that will also not be documented
 
 ---
 
+## Daily log - 19.02.2025
+
+### Daily log 19.02.2025 - Activity
+
+| Task                                   | Description                                                      | Notes                                              | Status | Start Date | Completion Date | Hours Needed |
+|----------------------------------------|------------------------------------------------------------------|---------------------------------------------------|--------|------------|----------------|--------------|
+| Develop and document first project idea | Brainstorm an initial project concept and document key aspects  | Consider feasibility and technical requirements    | 💡      | 18.02.2025  | ---            | 4 hrs        |
+| Mandatory aspects for the project      | Refer to the competency matrix for required elements            | Ensure alignment with learning objectives          | 💡      | 18.02.2025 | ---            | 4 hrs        |
+| Use-case with practical benefit        | Define a use case that has real-world applications              | Focus on practical utility and problem-solving     | 💡     | 18.02.2025  | ---            | 4 hrs        |
+| Doing a simple practical exercise      | Complete a hands-on task to apply learned concepts              | Helps reinforce learning through practice         | ❌    | 18.02.2025  | ---         | 2 hrs        |
+| Repeating theory (Cloud)               | Review and consolidate cloud computing concepts                 | Strengthen foundational knowledge                 | ❌   | 18.02.2025  | ---            | 3 hrs        |
+
+### Daily log 19.02.2025 - Summary
+
+### Daily log 19.02.2025 - Daily Results
+
+### Daily log 19.02.2025 - Problems
+
+### Daily log 19.02.2025 - Used Resources
+
+### Daily log 19.02.2025 - Exercises
+
+---
 
