@@ -1,4 +1,5 @@
 **1. Introduction to Cloud Computing**
+
 Cloud computing is the delivery of computing services including servers, storage, databases, networking, software, and more over the internet (the cloud) to offer faster innovation, flexible resources, and economies of scale. Instead of owning physical data centers or servers, organizations can rent computing resources on-demand from a cloud provider.
 
 **2. Types of Cloud Computing**
