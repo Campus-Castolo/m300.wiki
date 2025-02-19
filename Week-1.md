@@ -132,6 +132,11 @@ Here are the results of my work form the 19.02.2025
 
 ### Daily log 19.02.2025 - Used Resources
 
+- [📃Repetition Document #1](https://github.com/Campus-Castolo/m169/wiki/Theory)
+- [📃Repetition Document #2](https://github.com/Campus-Castolo/m346)
+- [What are cloud services](https://www.redhat.com/en/topics/cloud-computing/what-are-cloud-services)
+- [Cloud Basics](https://www.geeksforgeeks.org/cloud-computing-tutorial/)
+
 ### Daily log 19.02.2025 - Exercises
 
 ---
