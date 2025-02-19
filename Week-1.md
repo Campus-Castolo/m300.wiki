@@ -23,6 +23,56 @@ I have setup my Github repository by using a `script` that uses a `github token`
 I have meticilously revised my repository which is based of a template repository and linked it in the link list provided by the teacher.
 I have begun drafting an initial idea what I want to do for the project but I'm still unsure what I'll choose eventually, also taking the appropriate steps to ensure that milestones of the project are in accordance with the [competency matrix](https://gitlab.com/ch-tbz-it/Stud/m300/m300-bivo2021/-/blob/main/Kompetenzmatrix.md).
 
+### Daily log - Daily Results
 
+<summary>
+
+#!/bin/bash
+
+# Function to create a GitHub repository
+create_github_repo() {
+    local token="$1"
+    local repo_name="$2"
+    local create_in="$3"
+
+    # Determine URL based on user or organization context
+    if [[ "$create_in" == "user" ]]; then
+        url="https://api.github.com/user/repos"
+    elif [[ "$create_in" == "organization" ]]; then
+        echo "Enter organization name:"
+        read org_name
+        url="https://api.github.com/orgs/$org_name/repos"
+    else
+        echo "Invalid option. Please choose 'user' or 'organization'."
+        exit 1
+    fi
+
+    # Create repo using GitHub API
+    response=$(curl -s -H "Authorization: token $token" -d "{\"name\":\"$repo_name\"}" "$url")
+
+    # Check response for errors
+    if [[ $(echo "$response" | jq -r '.message') != "null" ]]; then
+        echo "Error creating repository: $(echo "$response" | jq -r '.message')"
+        exit 1
+    else
+        echo "Repository '$repo_name' created successfully."
+    fi
+}
+
+# Main script starts here
+echo "Enter GitHub token:"
+read github_token
+
+echo "Enter repository name:"
+read repo_name
+
+echo "Where do you want to create the repository? (user/organization):"
+read create_in
+
+# Call function to create repository
+create_github_repo "$github_token" "$repo_name" "$create_in"
+
+
+</summary>
 
 
