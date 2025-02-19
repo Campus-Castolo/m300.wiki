@@ -83,7 +83,7 @@ No problems have occured on my end
 
 ### Daily log 18.02.2025 - Used ressources
 - [AWS Learner Lab](https://us-east-1.console.aws.amazon.com/console/home?region=us-east-1#)
-- [Competency Matrix](https://gitlab.com/ch-tbz-it/Stud/m300/m300-bivo2021/-/blob/main/Kompetenzmatrix.md)
+- [Competency Matrix](https://github.com/Campus-Castolo/m300/blob/main/Files/competency-matrix.md)
 
 ### Daily log 18.02.2025 - Exercises
 None, due to lack of new things to learn. Will start 1st pratical Exercise tomorrow
