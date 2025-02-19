@@ -101,6 +101,7 @@ No problems have occured on my end
 - [Competency Matrix](https://github.com/Campus-Castolo/m300/blob/main/Files/competency-matrix.md)
 - [📃Repetition Document #1](https://github.com/Campus-Castolo/m169/wiki/Theory)
 - [📃Repetition Document #2](https://github.com/Campus-Castolo/m346)
+- [What are cloud services](https://www.redhat.com/en/topics/cloud-computing/what-are-cloud-services)
 
 ### Daily log 18.02.2025 - Exercises
 None, due to lack of new things to learn. Will start 1st pratical Exercise tomorrow
