@@ -2,7 +2,6 @@
 Tasks and experiences gained from week 1, spanning from the 17.02 till the 23.02.2025
 
 ## Task list
-task list given by the teacher
 
 | Task                                   | Description                                                      | Notes                                              | Status | Start Date | Completion Date | Hours Needed |
 |----------------------------------------|------------------------------------------------------------------|---------------------------------------------------|--------|------------|----------------|--------------|
@@ -11,6 +10,8 @@ task list given by the teacher
 | Develop and document first project idea | Brainstorm an initial project concept and document key aspects  | Consider feasibility and technical requirements    | 💡      | 18.02.2025  | ---            | 4 hrs        |
 | Mandatory aspects for the project      | Refer to the competency matrix for required elements            | Ensure alignment with learning objectives          | 💡      | 18.02.2025 | ---            | 4 hrs        |
 | Use-case with practical benefit        | Define a use case that has real-world applications              | Focus on practical utility and problem-solving     | 💡     | 18.02.2025  | ---            | 4 hrs        |
+| Doing a simple practical exercise      | Complete a hands-on task to apply learned concepts              | Helps reinforce learning through practice         | ❌    | 2025-02-14  | TBD            | 2 hrs        |
+| Repeating theory (Cloud)               | Review and consolidate cloud computing concepts                 | Strengthen foundational knowledge                 | ❌   | 2025-02-14  | TBD            | 3 hrs        |
 
 <h6>Task 3 to 6 are one task however for better readability it is split up into the three categories</h6>
 
@@ -27,6 +28,7 @@ The Daily activities of Tuesday 18.02.2025
 | Develop and document first project idea | Brainstorm an initial project concept and document key aspects  | Consider feasibility and technical requirements    | 💡      | 18.02.2025  | ---            | 4 hrs        |
 | Mandatory aspects for the project      | Refer to the competency matrix for required elements            | Ensure alignment with learning objectives          | 💡      | 18.02.2025 | ---            | 4 hrs        |
 | Use-case with practical benefit        | Define a use case that has real-world applications              | Focus on practical utility and problem-solving     | 💡     | 18.02.2025  | ---            | 4 hrs        |
+
 
 ### Daily log 18.02.2025 - summary
 I am not going to sugarcoat it or lie today, I have learnt nothing new or something of substance, I just went over the the basics again.
