@@ -17,13 +17,14 @@ task list given by the teacher
 ## Daily log - 18.02.2025
 The Daily activities of Tuesday 18.02.2025
 
-### Daily log - summary
-Today, I have learnt nothing of substance.
+### Daily log 18.02.2025 - summary
+Today, I have learnt nothing of new, i just went over the the basics again.
 I have setup my Github repository by using a `script` that uses a `github token` to automatically setup a repository with the name of my choosing under the appropriate user or organization.
 I have meticilously revised my repository which is based of a template repository and linked it in the link list provided by the teacher.
 I have begun drafting an initial idea what I want to do for the project but I'm still unsure what I'll choose eventually, also taking the appropriate steps to ensure that milestones of the project are in accordance with the [competency matrix](https://gitlab.com/ch-tbz-it/Stud/m300/m300-bivo2021/-/blob/main/Kompetenzmatrix.md).
 
-### Daily log - Daily Results
+### Daily log 18.02.2025 - Daily Results
+The script I used for creating the GitHub Repository based of the Template Repository, click on details for more. The Outcome is this Repository inkl. Wiki, mind you that this is only the actual part of the script that does the main function.
 
 <summary>
 <details>
@@ -37,7 +38,7 @@ create_github_repo() {
     local repo_name="$2"
     local create_in="$3"
 
-    # Determine URL based on user or organization context
+    # Determine URL user or organization
     if [[ "$create_in" == "user" ]]; then
         url="https://api.github.com/user/repos"
     elif [[ "$create_in" == "organization" ]]; then
@@ -77,4 +78,9 @@ create_github_repo "$github_token" "$repo_name" "$create_in"
 </details>
 </summary>
 
+### Daily Log 18.02.2025 - Problems
+No problems have occured on my end
+
+### Daily log 18.02.2025 - Used ressources
+- [AWS Learner Lab]()
 
