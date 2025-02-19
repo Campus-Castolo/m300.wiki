@@ -9,9 +9,10 @@ task list given by the teacher
 | Set up own learning environment        | Configure a personalized workspace for development and learning | Ensure all necessary tools and software are installed | ✅   | 18.02.2025  | 18.02.2025      | 0.5 hrs        |
 | Add repository link to link list       | Include the repository URL in the designated list                | Keep the list organized for easy access           | ✅      | 18.02.2025  | 18.02.2025      | 0.1 hr         |
 | Develop and document first project idea | Brainstorm an initial project concept and document key aspects  | Consider feasibility and technical requirements    | 💡      | 18.02.2025  | ---            | 4 hrs        |
-| Mandatory aspects for the project      | Refer to the competency matrix for required elements            | Ensure alignment with learning objectives          | 💡      | 18.02.2025 | ---            | 3 hrs        |
+| Mandatory aspects for the project      | Refer to the competency matrix for required elements            | Ensure alignment with learning objectives          | 💡      | 18.02.2025 | ---            | 4 hrs        |
 | Use-case with practical benefit        | Define a use case that has real-world applications              | Focus on practical utility and problem-solving     | 💡     | 18.02.2025  | ---            | 4 hrs        |
 
+<h6>Task 3 to 6 are one task however for better readability it is split up into the three categories</h6>
 
 ---
 
