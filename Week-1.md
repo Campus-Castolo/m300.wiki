@@ -26,7 +26,9 @@ I have begun drafting an initial idea what I want to do for the project but I'm 
 ### Daily log - Daily Results
 
 <summary>
+<details>
 
+```bash
 #!/bin/bash
 
 # Function to create a GitHub repository
@@ -71,8 +73,8 @@ read create_in
 
 # Call function to create repository
 create_github_repo "$github_token" "$repo_name" "$create_in"
-
-
+```
+</details>
 </summary>
 
 
