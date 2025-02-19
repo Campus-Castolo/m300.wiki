@@ -20,7 +20,13 @@ task list given by the teacher
 The Daily activities of Tuesday 18.02.2025
 
 ### Daily log 18.02.2025 - Activity
-
+| Task                                   | Description                                                      | Notes                                              | Status | Start Date | Completion Date | Hours Needed |
+|----------------------------------------|------------------------------------------------------------------|---------------------------------------------------|--------|------------|----------------|--------------|
+| Set up own learning environment        | Configure a personalized workspace for development and learning | Ensure all necessary tools and software are installed | ✅   | 18.02.2025  | 18.02.2025      | 0.5 hrs        |
+| Add repository link to link list       | Include the repository URL in the designated list                | Keep the list organized for easy access           | ✅      | 18.02.2025  | 18.02.2025      | 0.1 hr         |
+| Develop and document first project idea | Brainstorm an initial project concept and document key aspects  | Consider feasibility and technical requirements    | 💡      | 18.02.2025  | ---            | 4 hrs        |
+| Mandatory aspects for the project      | Refer to the competency matrix for required elements            | Ensure alignment with learning objectives          | 💡      | 18.02.2025 | ---            | 4 hrs        |
+| Use-case with practical benefit        | Define a use case that has real-world applications              | Focus on practical utility and problem-solving     | 💡     | 18.02.2025  | ---            | 4 hrs        |
 
 ### Daily log 18.02.2025 - summary
 I am not going to sugarcoat it or lie today, I have learnt nothing new or something of substance, I just went over the the basics again.
@@ -92,5 +98,5 @@ No problems have occured on my end
 
 ### Daily log 18.02.2025 - Exercises
 None, due to lack of new things to learn. Will start 1st pratical Exercise tomorrow
-
+Also theory is just repetition that will also not be documented
 
