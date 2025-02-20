@@ -36,3 +36,40 @@ The Shared Responsibility Model serves as a starting point for discussions about
 
 Amazon EC2: Users are responsible for managing the operating system of the EC2 instance, which can be likened to managing a virtual machine.
 AWS Lambda: The cloud provider manages the underlying operating system, so users only need to focus on writing functions without worrying about system updates or maintenance.
+
+---
+
+### What is Identity and Access Management (IAM)?
+
+In businesses, managing access to sensitive information is crucial to ensure that only authorized individuals can access it. Identity and Access Management (IAM) has gained significant importance within companies, even outside of the cloud context. Central elements of IAM include **Principals** (users who access information) and **Resources** (information sources that need to be protected). Typical users can be company employees or customers consuming company services, while resources may include applications, databases, or network drives. Access to these resources is either allowed or denied, with the granularity of control being as detailed as restricting access to specific tables or columns in a database.
+
+In the context of cloud services, Cloud Service Providers (CSPs) offer IAM services to control access to cloud services. In AWS, this service is called **AWS Identity and Access Management (IAM)**.
+
+### Authentication vs. Authorization
+
+Two important terms in IAM are **Authentication** and **Authorization**, which are often confused:
+
+- **Authentication**: This process verifies the identity of a person or application. In IT, common methods include usernames, passwords, or SMS codes for two-factor authentication. Outside the IT context, authentication might involve proving your identity with personal details, like when calling customer service or ordering from a government office.
+
+- **Authorization**: This determines what a user or principal can and cannot do, typically following successful authentication. For example, in a hotel, only authenticated guests receive a room card to access their rooms and amenities, while cleaning staff have a card that allows them access to all rooms during working hours.
+
+### AWS Identity and Access Management (IAM)
+
+Within an AWS account, the **AWS Identity and Access Management (IAM)** service is used to manage users, groups, and roles, and it controls access to AWS services and resources. Security is a top priority for AWS, so permissions must be explicitly granted by the user, and by default, they are not available.
+
+![image](https://github.com/user-attachments/assets/077d91f5-9de1-45ff-a5f9-960c867ad076)
+
+#### Key IAM Concepts:
+
+- **Principal**: A principal represents an identity, such as an individual user (employee) or an application granted permissions via a role. Users can be organized into groups (e.g., database administrators), where all members inherit group permissions. Applications typically receive permissions via roles, which provide temporary access to resources.
+
+- **Authentication**: Before sending a request to AWS, a principal must authenticate. For AWS account users, this involves logging in with an email address and password. IAM users require an AWS account ID or alias with a username and password, or API/CLI users need an **Access Key** and **Secret Key**.
+
+- **Request**: When a principal attempts an action (e.g., starting a virtual machine) via the AWS Console, API, or CLI, they send a request specifying the action and the resource. IAM checks the request against policies to determine if authorization is granted.
+
+- **Authorization**: To perform an action, a request must be authorized. AWS evaluates the request based on permissions defined in **policies** (typically JSON documents), which specify allowed or denied actions. If multiple conflicting policies exist, the request is denied. By default, all requests are denied unless explicitly allowed by a policy.
+
+#### AWS Root User vs IAM User
+
+- **Root User**: This is the user who created the AWS account and has full permissions within the account. It is highly recommended to secure this user with multi-factor authentication (MFA). For day-to-day tasks, it is advisable to use an IAM user with a limited set of permissions rather than using the root user.
+
