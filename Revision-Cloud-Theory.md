@@ -159,12 +159,12 @@ The **AWS SDK** is designed for developers to integrate AWS services into their 
 Each programming language has its own documentation for installation and usage. Some examples include:
 
 - **Python**: 
-  - [[AWS SDK for Python Installation](https://chatgpt.com/c/67b6f998-8f78-8001-a530-083075fdc0fe#)](#)
-  - [[AWS SDK for Python API Reference](https://chatgpt.com/c/67b6f998-8f78-8001-a530-083075fdc0fe#)](#)
+  - [AWS SDK for Python Installation](https://chatgpt.com/c/67b6f998-8f78-8001-a530-083075fdc0fe#)
+  - [AWS SDK for Python API Reference](https://chatgpt.com/c/67b6f998-8f78-8001-a530-083075fdc0fe#)
   
 - **JavaScript**: 
-  - [[AWS SDK for JavaScript Installation](https://chatgpt.com/c/67b6f998-8f78-8001-a530-083075fdc0fe#)](#)
-  - [[AWS SDK for JavaScript API Reference](https://chatgpt.com/c/67b6f998-8f78-8001-a530-083075fdc0fe#)](#)
+  - [AWS SDK for JavaScript Installation](https://chatgpt.com/c/67b6f998-8f78-8001-a530-083075fdc0fe#)
+  - [AWS SDK for JavaScript API Reference](https://chatgpt.com/c/67b6f998-8f78-8001-a530-083075fdc0fe#)
 
 **Note**: An AWS SDK is not required for completing exercises in the training modules.
 
