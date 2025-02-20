@@ -115,7 +115,7 @@ Also theory is just repetition that will also not be documented
 
 | Task                                   | Description                                                      | Notes                                              | Status | Start Date | Completion Date | Hours Needed |
 |----------------------------------------|------------------------------------------------------------------|---------------------------------------------------|--------|------------|----------------|--------------|
-| Develop and document first project idea | Brainstorm an initial project concept and document key aspects  | Consider feasibility and technical requirements    | 💡      | 18.02.2025  | ---            | 4 hrs        |
+| Develop and document first project idea | Brainstorm an initial project concept and document key aspects  | Consider feasibility and technical requirements    | ✅      | 18.02.2025  | ---            | 4 hrs        |
 | Mandatory aspects for the project      | Refer to the competency matrix for required elements            | Ensure alignment with learning objectives          | 💡      | 18.02.2025 | ---            | 4 hrs        |
 | Use-case with practical benefit        | Define a use case that has real-world applications              | Focus on practical utility and problem-solving     | 💡     | 18.02.2025  | ---            | 4 hrs        |
 | Repeating theory (Cloud)               | Review and consolidate cloud computing concepts                 | Strengthen foundational knowledge                 | 🔁   | 18.02.2025  | 18.02.2025           | 3 hrs        |
