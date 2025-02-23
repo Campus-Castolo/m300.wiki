@@ -141,3 +141,12 @@ Here are the results of my work form the 19.02.2025
 
 ---
 
+## Daily log 20.02.2025
+
+### Daily Log 20.02.2025 - Activity
+
+| Task                                   | Description                                                      | Notes                                              | Status | Start Date | Completion Date | Hours Needed |
+|----------------------------------------|------------------------------------------------------------------|---------------------------------------------------|--------|------------|----------------|--------------|
+| 💡      | 18.02.2025 | ---            | 4 hrs        |
+| Use-case with practical benefit        | Define a use case that has real-world applications              | Focus on practical utility and problem-solving     | 💡     | 18.02.2025  | ---            | 4 hrs        |
+| Doing a simple practical exercise      | Complete a hands-on task to apply learned concepts              | Helps reinforce learning through practice         | ❌    | 18.02.2025  | ---         | 2 hrs        |
