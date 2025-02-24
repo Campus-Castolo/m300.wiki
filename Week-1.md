@@ -182,5 +182,9 @@ runcmd:
 ```
 
 ### Daily Log 20.02.2025 - Problems
+no problems occured, only a small syntax error where in I made one intendation more
+
 ### Daily Log 20.02.2025 - Used Resources
+- [Amazon Cloud Init Documentation](https://docs.aws.amazon.com/linux/al2023/ug/cloud-init.html#:~:text=The%20cloud-init%20package%20is%20an%20open-source%20application%20that,what%20occurs%20to%20your%20instance%20at%20boot%20time.)
+
 ### Daily Log 20.02.2025 - Exercises
