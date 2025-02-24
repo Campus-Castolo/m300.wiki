@@ -188,3 +188,43 @@ no problems occured, only a small syntax error where in I made one intendation m
 - [Amazon Cloud Init Documentation](https://docs.aws.amazon.com/linux/al2023/ug/cloud-init.html#:~:text=The%20cloud-init%20package%20is%20an%20open-source%20application%20that,what%20occurs%20to%20your%20instance%20at%20boot%20time.)
 
 ### Daily Log 20.02.2025 - Exercises
+As in explained in summary
+
+---
+
+## Weekly Summary - 17.02-23.02.2025
+
+### Weekly Summary - 17.02-23.02.2025 - Activity
+
+Task | Description | Notes | Status | Start Date | Completion Date | Hours Needed
+-- | -- | -- | -- | -- | -- | --
+Set up own learning environment | Configure a personalized workspace for development and learning | Ensure all necessary tools and software are installed | ✅ | 18.02.2025 | 18.02.2025 | 0.5 hrs
+Add repository link to link list | Include the repository URL in the designated list | Keep the list organized for easy access | ✅ | 18.02.2025 | 18.02.2025 | 0.1 hr
+Develop and document first project idea | Brainstorm an initial project concept and document key aspects | Consider feasibility and technical requirements | ✅ | 18.02.2025 | 19.02.2025 | 4 hrs
+Mandatory aspects for the project | Refer to the competency matrix for required elements | Ensure alignment with learning objectives | ✅ | 18.02.2025 | 19.02.2025 | 4 hrs
+Use-case with practical benefit | Define a use case that has real-world applications | Focus on practical utility and problem-solving | ✅ | 18.02.2025 | 19.02.2025 | 4 hrs
+Doing a simple practical exercise | Complete a hands-on task to apply learned concepts | Helps reinforce learning through practice | ✅ | 18.02.2025 | 20.02.2025 | 2 hrs
+Repeating theory (Cloud) | Review and consolidate cloud computing concepts | Strengthen foundational knowledge | ✅ | 18.02.2025 | 19.02.2025 | 3 hrs
+
+### Weekly Summary - 17.02-23.02.2025 - Summary
+In my Opinion it was quite a productive week, with repeating Cloud Basics and already having the Idea and the approach on how to tackle my project I would say my Project will be ready for deployment in two weeks if I keep working consistent like I've done now. Having a Hands-on Task was quite fun because it allowed me to reexperience and redo the first cloud module we had at TBZ and was a part of the cloud basic repetition.
+
+### Weekly Summary - 17.02-23.02.2025 - Weekly Results
+Task | Description | Notes | Status | Start Date | Completion Date | Hours Needed
+-- | -- | -- | -- | -- | -- | --
+Set up own learning environment | Configure a personalized workspace for development and learning | Ensure all necessary tools and software are installed | ✅ | 18.02.2025 | 18.02.2025 | 0.5 hrs
+Add repository link to link list | Include the repository URL in the designated list | Keep the list organized for easy access | ✅ | 18.02.2025 | 18.02.2025 | 0.1 hr
+Develop and document first project idea | Brainstorm an initial project concept and document key aspects | Consider feasibility and technical requirements | ✅ | 18.02.2025 | 19.02.2025 | 4 hrs
+Mandatory aspects for the project | Refer to the competency matrix for required elements | Ensure alignment with learning objectives | ✅ | 18.02.2025 | 19.02.2025 | 4 hrs
+Use-case with practical benefit | Define a use case that has real-world applications | Focus on practical utility and problem-solving | ✅ | 18.02.2025 | 19.02.2025 | 4 hrs
+Doing a simple practical exercise | Complete a hands-on task to apply learned concepts | Helps reinforce learning through practice | ✅ | 18.02.2025 | 20.02.2025 | 2 hrs
+Repeating theory (Cloud) | Review and consolidate cloud computing concepts | Strengthen foundational knowledge | ✅ | 18.02.2025 | 19.02.2025 | 3 hrs
+
+
+### Weekly Summary - 17.02-23.02.2025 - Problems
+Only encountered small inconveniences, insufficient access rights for user making having access to core services for my project impossible, sadly this is a reality I have to work around.
+
+### Weekly Summary - 17.02-23.02.2025 - Open Questions
+- What is the actual goal of the project, since many of the platform connecting services that Amazon AWS provides are prohibited for us, owners of a student account. Thus begging the question what is the actual goal, using multiple services on just AWS or actually incorporating different platforms (3rd Party)
+- Is it possible to work from remote since lets face it the task given is fully achievable on your own without help from the teacher and help from the teacher is only needed if really something goes wrong, else one can rely on friend and classmates to solve problems.
+- How should I incorportate the cross platform services if the services on AWS that allow 3rd party platforms to interact with Amazon AWS are prohibited to us.
