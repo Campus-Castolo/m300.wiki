@@ -228,3 +228,7 @@ Only encountered small inconveniences, insufficient access rights for user makin
 - What is the actual goal of the project, since many of the platform connecting services that Amazon AWS provides are prohibited for us, owners of a student account. Thus begging the question what is the actual goal, using multiple services on just AWS or actually incorporating different platforms (3rd Party)
 - Is it possible to work from remote since lets face it the task given is fully achievable on your own without help from the teacher and help from the teacher is only needed if really something goes wrong, else one can rely on friend and classmates to solve problems.
 - How should I incorportate the cross platform services if the services on AWS that allow 3rd party platforms to interact with Amazon AWS are prohibited to us.
+
+---
+
+<h6>last edited on 24.02.2025 - fixed spelling mistake</h6>
