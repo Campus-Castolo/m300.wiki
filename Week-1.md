@@ -133,6 +133,14 @@ Here are the results of my work form the 19.02.2025:
 - [📃Cloud Theory Revision](https://github.com/Campus-Castolo/m300/wiki/Revision-Cloud-Theory)
 
 ### Daily log 19.02.2025 - Problems
+no problems occured, except having problems with AWS in itself.
+However this is not my concern since I cannot do much about it AWS Student Lab has much restricted
+following services that I need arent accessable by Student Account:
+- Code Pipeline has no functionality
+- AWS Cloud9 has no functionality
+- IAM has no functionality
+I'm sure there are more services that arent available to us students however I dont want to go investigate, I'll figure it out as I go along.
+Also there is always a workaround so I'll manage, the problem is, and take this as critique, the problem is that this significantly decreases freedom and creative expression also making it a bit more complicated integrating different platforms such as GitHub because the only service of AWS that connects GitHub isn't accesible to us
 
 ### Daily log 19.02.2025 - Used Resources
 
@@ -142,6 +150,7 @@ Here are the results of my work form the 19.02.2025:
 - [Cloud Basics](https://www.geeksforgeeks.org/cloud-computing-tutorial/)
 
 ### Daily log 19.02.2025 - Exercises
+No exercises done today
 
 ---
 
@@ -151,6 +160,27 @@ Here are the results of my work form the 19.02.2025:
 
 | Task                                   | Description                                                      | Notes                                              | Status | Start Date | Completion Date | Hours Needed |
 |----------------------------------------|------------------------------------------------------------------|---------------------------------------------------|--------|------------|----------------|--------------|
-| Mandatory aspects for the project      | Refer to the competency matrix for required elements            | Ensure alignment with learning objectives          | ✅      | 18.02.2025 | ---            | 4 hrs        |
-| Use-case with practical benefit        | Define a use case that has real-world applications              | Focus on practical utility and problem-solving     | ✅     | 18.02.2025  | ---            | 4 hrs        |
-| Doing a simple practical exercise      | Complete a hands-on task to apply learned concepts              | Helps reinforce learning through practice         | ❌    | 18.02.2025  | ---         | 2 hrs        |
+| Doing a simple practical exercise      | Complete a hands-on task to apply learned concepts              | Helps reinforce learning through practice         | ✅    | 18.02.2025  | ---         | 2 hrs        |
+
+### Daily Log 20.02.2025 - Summary
+Did a practical exercise; For the first time I used a Cloud-Init file to setup a EC2 instance instead of configuring it manually. The Cloud Init File will do the following: Make sure the EC2 Instance has the apache2 package installed automatically and modify the default webpage to another webpage, after successful setup I have delted the EC2 instance again, since I dont want to generate unecessary costs.
+
+### Daily Log 20.02.2025 - Daily Results
+
+```init
+#cloud-config
+package_update: true
+package_upgrade: true
+packages:
+  - apache2
+
+runcmd:
+  - systemctl start apache2
+  - systemctl enable apache2
+  - echo "<html><head><title>Custom Web Page</title></head><body><h1>Welcome to My EC2 Web Server</h1><p>This is a custom web page running on an AWS EC2 instance.</p></body></html>" > /var/www/html/index.html
+  - systemctl restart apache2
+```
+
+### Daily Log 20.02.2025 - Problems
+### Daily Log 20.02.2025 - Used Resources
+### Daily Log 20.02.2025 - Exercises
