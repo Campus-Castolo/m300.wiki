@@ -116,15 +116,19 @@ Also theory is just repetition that will also not be documented
 | Task                                   | Description                                                      | Notes                                              | Status | Start Date | Completion Date | Hours Needed |
 |----------------------------------------|------------------------------------------------------------------|---------------------------------------------------|--------|------------|----------------|--------------|
 | Develop and document first project idea | Brainstorm an initial project concept and document key aspects  | Consider feasibility and technical requirements    | ✅      | 18.02.2025  | ---            | 4 hrs        |
-| Mandatory aspects for the project      | Refer to the competency matrix for required elements            | Ensure alignment with learning objectives          | 💡      | 18.02.2025 | ---            | 4 hrs        |
-| Use-case with practical benefit        | Define a use case that has real-world applications              | Focus on practical utility and problem-solving     | 💡     | 18.02.2025  | ---            | 4 hrs        |
+| Mandatory aspects for the project      | Refer to the competency matrix for required elements            | Ensure alignment with learning objectives          | ✅      | 18.02.2025 | ---            | 4 hrs        |
+| Use-case with practical benefit        | Define a use case that has real-world applications              | Focus on practical utility and problem-solving     | ✅     | 18.02.2025  | ---            | 4 hrs        |
 | Repeating theory (Cloud)               | Review and consolidate cloud computing concepts                 | Strengthen foundational knowledge                 | 🔁   | 18.02.2025  | 18.02.2025           | 3 hrs        |
 | Doing a simple practical exercise      | Complete a hands-on task to apply learned concepts              | Helps reinforce learning through practice         | ❌    | 18.02.2025  | ---         | 2 hrs        |
 
 ### Daily log 19.02.2025 - Summary
+Started with initial draft of Project Idea made sure that the Project aligns and considers the competency matrix, with focus point on having all on Advanced.
+Short Summary Project Idea: Pushing docker build to Amazon ECR (Elastic Container Registery) defining ECS task and then deploying this in public subnet in two availability with ECC (Elastic Container Cluster) spanning over the two, in private subnet exists Amazon RDS (Amazon Relational Database System) making replication into other availability zone. Excluded is a S3 Block Storage using SnapShot to backup Database and Amazon CloudWatch to monitor, log and alert; See down below in results for graphic.
 
 ### Daily log 19.02.2025 - Daily Results
-Here are the results of my work form the 19.02.2025
+Here are the results of my work form the 19.02.2025:
+
+![image](https://github.com/user-attachments/assets/81857731-f10d-437d-99ed-3b655369e0b8)
 
 - [📃Cloud Theory Revision](https://github.com/Campus-Castolo/m300/wiki/Revision-Cloud-Theory)
 
@@ -147,6 +151,6 @@ Here are the results of my work form the 19.02.2025
 
 | Task                                   | Description                                                      | Notes                                              | Status | Start Date | Completion Date | Hours Needed |
 |----------------------------------------|------------------------------------------------------------------|---------------------------------------------------|--------|------------|----------------|--------------|
-| 💡      | 18.02.2025 | ---            | 4 hrs        |
-| Use-case with practical benefit        | Define a use case that has real-world applications              | Focus on practical utility and problem-solving     | 💡     | 18.02.2025  | ---            | 4 hrs        |
+| Mandatory aspects for the project      | Refer to the competency matrix for required elements            | Ensure alignment with learning objectives          | ✅      | 18.02.2025 | ---            | 4 hrs        |
+| Use-case with practical benefit        | Define a use case that has real-world applications              | Focus on practical utility and problem-solving     | ✅     | 18.02.2025  | ---            | 4 hrs        |
 | Doing a simple practical exercise      | Complete a hands-on task to apply learned concepts              | Helps reinforce learning through practice         | ❌    | 18.02.2025  | ---         | 2 hrs        |
