@@ -4,6 +4,15 @@
 
 ## Weekly log entries
 
+| Emoji | Status Meaning |
+|--------|---------------------------|
+| ❌ | Not begun |
+| ✅ | Finished |
+| 💡 | Work in progress |
+| 🛠️ | Work in progress (development) |
+| 🔁 | Revise something |
+
+
 ### [Week 1 - 17.02.2025 - 23.02.2025](https://github.com/Campus-Castolo/m300/wiki/Week-1-%E2%80%90-17.02.2025-%E2%80%90-23.02.2025)
 ### [Week 2](https://github.com/Rayleeigh/m300/wiki/week-2)
 ### [Week 3](https://github.com/Rayleeigh/m300/wiki/week-3)
