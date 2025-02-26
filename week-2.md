@@ -11,8 +11,8 @@ Tasks and experiences gained from week 2, spanning from the 24.02 till the 02.03
 | Setup VPC in AWS                                                  | Create a Virtual Private Cloud for project infrastructure | Define subnets  | ❌      | 26.02.2025 | 26.02.2025      | 1.5 hrs      |
 | Research workflow integration                                     | Investigate automation and CI/CD workflows                | Identify best practices for seamless integration | ❌      | 26.02.2025 | ---             | 1.5 hrs      |
 | Research Terraform GitHub → ECR                                   | Explore Terraform configurations for automating ECR setup | Understand security and IAM role requirements    | ❌      | 26.02.2025 | ---             | 2 hrs        |
-| Demo workflow pushing simple Hello World image into AWS ECR       | Implement a basic workflow for container image deployment | Validate successful push to AWS ECR              | ❌      | 26.02.2025 | ---             | 2.5 hrs      |
-| Demo "Hello World Image" to ECS task accessible via public subnet | Deploy and test a containerized app on ECS                | Ensure public accessibility and routing          | ❌      | 26.02.2025 | ---             | 3 hrs        |
+| Demo workflow pushing simple Hello World image into AWS ECR       | Implement a basic workflow for container image deployment | Validate successful push to AWS ECR              | ❌      | ---          | ---             | 3.5 hrs      |
+| Demo "Hello World Image" to ECS task accessible via public subnet | Deploy and test a containerized app on ECS                | Ensure public accessibility          | ❌      | ---      | ---             | 3 hrs        |
 
 ---
 
