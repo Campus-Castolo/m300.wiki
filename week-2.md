@@ -38,7 +38,7 @@ As a result, I have revised the project to replace the GitHub Actions-based auto
 Also I checked that the project is in congruency with the competency matrix, the only thing that now misses is a detailed project delivery list, yet I already checked that the current project is in congruency and within acceptable range of the competency matrix and expectations.
 
 ### Daily Log 25.02.2025 - Daily Results
-See in word document linked on home
+See this project document [GitHub Workflow to AWS ECR📃](https://tbzedu-my.sharepoint.com/:w:/g/personal/rayan_bopp_edu_tbz_ch/Ea-YLe65ZNFCucaNnEGkKN0BO97DI95dPrfn03jQ-INtsg?e=421jNr)
 
 ### Daily Log 25.02.2025 - Problems
 ### Daily Log 25.02.2025 - Used Resources
@@ -48,6 +48,12 @@ See in word document linked on home
 
 ## Daily Log 26.02.2025
 ### Daily Log 26.02.2025 - Activity
+
+| Task                                                              | Description                                               | Notes                                            | Status | Start Date | Completion Date | Hours Needed |
+|-------------------------------------------------------------------|-----------------------------------------------------------|--------------------------------------------------|--------|------------|-----------------|--------------|
+| Research workflow integration                                     | Investigate automation and CI/CD workflows                | Identify best practices for seamless integration | ❌      | 26.02.2025 | ---             | 1.5 hrs      |
+| Research Terraform GitHub → ECR                                   | Explore Terraform configurations for automating ECR setup | Understand security and IAM role requirements    | ❌      | 26.02.2025 | ---             | 2 hrs        |
+
 ### Daily Log 26.02.2025 - Summary
 ### Daily Log 26.02.2025 - Daily Results
 ### Daily Log 26.02.2025 - Problems
