@@ -41,7 +41,12 @@ Also I checked that the project is in congruency with the competency matrix, the
 See this project document [GitHub Workflow to AWS ECR📃](https://tbzedu-my.sharepoint.com/:w:/g/personal/rayan_bopp_edu_tbz_ch/Ea-YLe65ZNFCucaNnEGkKN0BO97DI95dPrfn03jQ-INtsg?e=421jNr)
 
 ### Daily Log 25.02.2025 - Problems
+No problems occured
+
 ### Daily Log 25.02.2025 - Used Resources
+I used chatGPT for inspiration purposes:
+- [ChatGPT](ChatGpt.com)
+
 ### Daily Log 25.02.2025 - Exercise
 
 ---
