@@ -45,7 +45,7 @@ No problems occured
 
 ### Daily Log 25.02.2025 - Used Resources
 I used chatGPT for inspiration purposes:
-- [ChatGPT](ChatGpt.com)
+- [ChatGPT](https://chatgpt.com)
 
 ### Daily Log 25.02.2025 - Exercise
 
