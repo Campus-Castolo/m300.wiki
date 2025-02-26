@@ -9,7 +9,7 @@ Tasks and experiences gained from week 2, spanning from the 24.02 till the 02.03
 | Rework initial project approach                                   | Adjust methodology and strategy for project execution     | Optimize workflow and efficiency                 | 🔄      | 25.02.2025 | 25.02.20              | 2 hrs        |
 | Rework congruency of project idea with competency matrix          | Align project requirements with competency expectations   | Ensure compliance with learning objectives       | 🔄      | 25.02.2025 | 25.02.2025             | 2 hrs        |
 | Setup VPC in AWS                                                  | Create a Virtual Private Cloud for project infrastructure | Define subnets  | ❌      | 26.02.2025 | 26.02.2025      | 1.5 hrs      |
-| Research workflow integration                                     | Investigate automation and CI/CD workflows                | Identify best practices for seamless integration | ❌      | 26.02.2025 | ---             | 1.5 hrs      |
+| Research workflow integration                                     | research automation and CI/CD workflows                | Identify best practices for seamless integration | ❌      | 26.02.2025 | ---             | 1.5 hrs      |
 | Research Terraform GitHub → ECR                                   | Explore Terraform configurations for automating ECR setup | Understand security and IAM role requirements    | ❌      | 26.02.2025 | ---             | 2 hrs        |
 | Demo workflow pushing simple Hello World image into AWS ECR       | Implement a basic workflow for container image deployment | Validate successful push to AWS ECR              | ❌      | ---          | ---             | 3.5 hrs      |
 | Demo "Hello World Image" to ECS task accessible via public subnet | Deploy and test a containerized app on ECS                | Ensure public accessibility          | ❌      | ---      | ---             | 3 hrs        |
@@ -48,6 +48,7 @@ I used chatGPT for inspiration purposes:
 - [ChatGPT](https://chatgpt.com)
 
 ### Daily Log 25.02.2025 - Exercise
+No Exercises made
 
 ---
 
@@ -56,7 +57,7 @@ I used chatGPT for inspiration purposes:
 
 | Task                                                              | Description                                               | Notes                                            | Status | Start Date | Completion Date | Hours Needed |
 |-------------------------------------------------------------------|-----------------------------------------------------------|--------------------------------------------------|--------|------------|-----------------|--------------|
-| Research workflow integration                                     | Investigate automation and CI/CD workflows                | Identify best practices for seamless integration | ❌      | 26.02.2025 | ---             | 1.5 hrs      |
+| Research workflow integration                                     | Research automation and CI/CD workflows                | Identify best practices for seamless integration | ❌      | 26.02.2025 | ---             | 1.5 hrs      |
 | Research Terraform GitHub → ECR                                   | Explore Terraform configurations for automating ECR setup | Understand security and IAM role requirements    | ❌      | 26.02.2025 | ---             | 2 hrs        |
 
 ### Daily Log 26.02.2025 - Summary
