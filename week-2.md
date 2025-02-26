@@ -22,9 +22,9 @@ The daily activities of tuesday 25.02.2025
 ### Daily Log 25.02.2025 - Activity
 | Task                                                              | Description                                               | Notes                                            | Status | Start Date | Completion Date | Hours Needed |
 |-------------------------------------------------------------------|-----------------------------------------------------------|--------------------------------------------------|--------|------------|-----------------|--------------|
-| Rework initial project idea                                       | Refine and enhance the project's core concept             | Ensure feasibility and alignment with goals      | 🔄      | 25.02.2025 | 25.02.2025             | 2 hrs        |
-| Rework initial project approach                                   | Adjust methodology and strategy for project execution     | Optimize workflow and efficiency                 | 🔄      | 25.02.2025 | 25.02.20              | 2 hrs        |
-| Rework congruency of project idea with competency matrix          | Align project requirements with competency expectations   | Ensure compliance with learning objectives       | 🔄      | 25.02.2025 | 25.02.2025             | 2 hrs        |
+| Rework initial project idea                                       | Refine and enhance the project's core concept             | Ensure feasibility and alignment with goals      | ✅      | 25.02.2025 | 25.02.2025             | 2 hrs        |
+| Rework initial project approach                                   | Adjust methodology and strategy for project execution     | Optimize workflow and efficiency                 | ✅      | 25.02.2025 | 25.02.20              | 2 hrs        |
+| Rework congruency of project idea with competency matrix          | Align project requirements with competency expectations   | Ensure compliance with learning objectives       | ✅      | 25.02.2025 | 25.02.2025             | 2 hrs        |
 
 ### Daily Log 25.02.2025 - Summary
 Due to restrictions imposed on the provided student lab account, I have reassessed my initial project approach. The limitations prevent access to essential AWS services and the execution of certain automated workflows, making my original plan unfeasible.
@@ -35,9 +35,11 @@ As a result, I have revised the project to replace the GitHub Actions-based auto
 2. Push Docker Image to Amazon ECR – The workflow will build and push the updated Docker image to an Amazon Elastic Container Registry (ECR) repository.
 3. Deploy the Image – The stored image will be built within ECR, preparing it for deployment.
 
-This streamlined approach ensures that infrastructure automation remains efficient while working within the constraints of the student lab environment.
+Also I checked that the project is in congruency with the competency matrix, the only thing that now misses is a detailed project delivery list, yet I already checked that the current project is in congruency and within acceptable range of the competency matrix and expectations.
 
 ### Daily Log 25.02.2025 - Daily Results
+See in word document linked on home
+
 ### Daily Log 25.02.2025 - Problems
 ### Daily Log 25.02.2025 - Used Resources
 ### Daily Log 25.02.2025 - Exercise
