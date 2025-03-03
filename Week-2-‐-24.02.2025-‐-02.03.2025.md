@@ -1,4 +1,4 @@
-# Week 2 24.02.2025 - 02.03.2025
+# Week 2 - 24.02.2025 - 02.03.2025
 Tasks and experiences gained from week 2, spanning from the 24.02 till the 02.03.2025
 
 ## Task list
