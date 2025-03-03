@@ -108,3 +108,5 @@ Meaning I had no time to work on the module.
 
 ### Weekly Summary - 24.02.2025 - 02.03.2025 - Open Questions
 There are no open questions, except the question for Homeoffice accomodation options.
+
+###### last revised on 03.03.2025 12:46, recent revisions are hidden due to name change of wiki page, see wiki history for full change history of week 2 [history wiki](https://github.com/Campus-Castolo/m300/wiki/_history)
