@@ -94,5 +94,16 @@ None
 | Demo "Hello World Image" to ECS task accessible via public subnet | Deploy and test a containerized app on ECS                | Ensure public accessibility          | ❌      | ---      | ---             |   ---      |
 
 ### Weekly Summary - 24.02.2025 - 02.03.2025 - Weekly Results
+| Task                                                              | Description                                               | Notes                                            | Status | Start Date | Completion Date | Hours Needed |
+|-------------------------------------------------------------------|-----------------------------------------------------------|--------------------------------------------------|--------|------------|-----------------|--------------|
+| Rework initial project idea                                       | Refine and enhance the project's core concept             | Ensure feasibility and alignment with goals      | ✅      | 25.02.2025 | 25.02.2025             | 2 hrs        |
+| Rework initial project approach                                   | Adjust methodology and strategy for project execution     | Optimize workflow and efficiency                 | ✅      | 25.02.2025 | 25.02.20              | 2 hrs        |
+| Rework congruency of project idea with competency matrix          | Align project requirements with competency expectations   | Ensure compliance with learning objectives       | ✅      | 25.02.2025 | 25.02.2025             | 2 hrs        |
+
 ### Weekly Summary - 24.02.2025 - 02.03.2025 - Problems
+No problems arose this week, this is mainly due to the fact that just like I predicted I couldn't make time this week to work on the module, which is regretable since this sets me back a week in my actual planning.
+As said I had to focus on concluding every task I started during my stay in the IT-department and make for a smooth transition of tasks between me and the appropriate team members also finish documenting code and theory of the things I learned. 
+Meaning I had no time to work on the module.
+
 ### Weekly Summary - 24.02.2025 - 02.03.2025 - Open Questions
+There are no open questions, except the question for Homeoffice accomodation options.
