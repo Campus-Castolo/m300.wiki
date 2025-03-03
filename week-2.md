@@ -5,14 +5,15 @@ Tasks and experiences gained from week 2, spanning from the 24.02 till the 02.03
 
 | Task                                                              | Description                                               | Notes                                            | Status | Start Date | Completion Date | Hours Needed |
 |-------------------------------------------------------------------|-----------------------------------------------------------|--------------------------------------------------|--------|------------|-----------------|--------------|
-| Rework initial project idea                                       | Refine and enhance the project's core concept             | Ensure feasibility and alignment with goals      | 🔄      | 25.02.2025 | 25.02.2025             | 2 hrs        |
-| Rework initial project approach                                   | Adjust methodology and strategy for project execution     | Optimize workflow and efficiency                 | 🔄      | 25.02.2025 | 25.02.20              | 2 hrs        |
-| Rework congruency of project idea with competency matrix          | Align project requirements with competency expectations   | Ensure compliance with learning objectives       | 🔄      | 25.02.2025 | 25.02.2025             | 2 hrs        |
-| Setup VPC in AWS                                                  | Create a Virtual Private Cloud for project infrastructure | Define subnets  | ❌      | 26.02.2025 | 26.02.2025      | 1.5 hrs      |
-| Research workflow integration                                     | research automation and CI/CD workflows                | Identify best practices for seamless integration | ❌      | 26.02.2025 | ---             | 1.5 hrs      |
-| Research Terraform GitHub → ECR                                   | Explore Terraform configurations for automating ECR setup | Understand security and IAM role requirements    | ❌      | 26.02.2025 | ---             | 2 hrs        |
-| Demo workflow pushing simple Hello World image into AWS ECR       | Implement a basic workflow for container image deployment | Validate successful push to AWS ECR              | ❌      | ---          | ---             | 3.5 hrs      |
-| Demo "Hello World Image" to ECS task accessible via public subnet | Deploy and test a containerized app on ECS                | Ensure public accessibility          | ❌      | ---      | ---             | 3 hrs        |
+| Rework initial project idea                                       | Refine and enhance the project's core concept             | Ensure feasibility and alignment with goals      | ✅      | 25.02.2025 | 25.02.2025             | 2 hrs        |
+| Rework initial project approach                                   | Adjust methodology and strategy for project execution     | Optimize workflow and efficiency                 | ✅      | 25.02.2025 | 25.02.20              | 2 hrs        |
+| Rework congruency of project idea with competency matrix          | Align project requirements with competency expectations   | Ensure compliance with learning objectives       | ✅      | 25.02.2025 | 25.02.2025             | 2 hrs        |
+| Setup VPC in AWS                                                  | Create a Virtual Private Cloud for project infrastructure | Define subnets  | ❌      | 26.02.2025 | 26.02.2025      |       |
+| Research workflow integration                                     | research automation and CI/CD workflows                | Identify best practices for seamless integration | ❌      | 26.02.2025 | ---             |    |
+| Research Terraform GitHub → ECR                                   | Explore Terraform configurations for automating ECR setup | Understand security and IAM role requirements    | ❌      | 26.02.2025 | ---             |         |
+| Demo workflow pushing simple Hello World image into AWS ECR       | Implement a basic workflow for container image deployment | Validate successful push to AWS ECR              | ❌      | ---          | ---             |       |
+| Demo "Hello World Image" to ECS task accessible via public subnet | Deploy and test a containerized app on ECS                | Ensure public accessibility          | ❌      | ---      | ---             |         |
+
 
 ---
 
@@ -57,19 +58,41 @@ No Exercises made
 
 | Task                                                              | Description                                               | Notes                                            | Status | Start Date | Completion Date | Hours Needed |
 |-------------------------------------------------------------------|-----------------------------------------------------------|--------------------------------------------------|--------|------------|-----------------|--------------|
-| Research workflow integration                                     | Research automation and CI/CD workflows                | Identify best practices for seamless integration | ❌      | 26.02.2025 | ---             | 1.5 hrs      |
-| Research Terraform GitHub → ECR                                   | Explore Terraform configurations for automating ECR setup | Understand security and IAM role requirements    | ❌      | 26.02.2025 | ---             | 2 hrs        |
+| Research workflow integration                                     | Research automation and CI/CD workflows                | Identify best practices for seamless integration | ❌      | 26.02.2025 | ---             |       |
+| Research Terraform GitHub → ECR                                   | Explore Terraform configurations for automating ECR setup | Understand security and IAM role requirements    | ❌      | 26.02.2025 | ---             |        |
 
 ### Daily Log 26.02.2025 - Summary
-### Daily Log 26.02.2025 - Daily Results
-### Daily Log 26.02.2025 - Problems
-### Daily Log 26.02.2025 - Used Resources
-### Daily Log 26.02.2025 - Exercise
+Unfortunatelly due to alot of meetings today and discussions I was unable to focus on these tasks. These tasks will have to be done another day. THis is in part due to me switching the IT-department next week meaning I need to finish all my work as soon as possible and make a smooth transition of tasks and responsibilities.
+Meaning I will be probably unable to complete any extra work this week.
 
-## Daily Log 26.02.2025
-### Daily Log 26.02.2025 - Activity
-### Daily Log 26.02.2025 - Summary
 ### Daily Log 26.02.2025 - Daily Results
+None
+
 ### Daily Log 26.02.2025 - Problems
+None
+
 ### Daily Log 26.02.2025 - Used Resources
+None
+
 ### Daily Log 26.02.2025 - Exercise
+None
+
+---
+
+## Weekly Summary - 24.02.2025 - 02.03.2025
+### Weekly Summary - 24.02.2025 - 02.03.2025 - Activity
+
+| Task                                                              | Description                                               | Notes                                            | Status | Start Date | Completion Date | Hours Needed |
+|-------------------------------------------------------------------|-----------------------------------------------------------|--------------------------------------------------|--------|------------|-----------------|--------------|
+| Rework initial project idea                                       | Refine and enhance the project's core concept             | Ensure feasibility and alignment with goals      | ✅      | 25.02.2025 | 25.02.2025             | 2 hrs        |
+| Rework initial project approach                                   | Adjust methodology and strategy for project execution     | Optimize workflow and efficiency                 | ✅      | 25.02.2025 | 25.02.20              | 2 hrs        |
+| Rework congruency of project idea with competency matrix          | Align project requirements with competency expectations   | Ensure compliance with learning objectives       | ✅      | 25.02.2025 | 25.02.2025             | 2 hrs        |
+| Setup VPC in AWS                                                  | Create a Virtual Private Cloud for project infrastructure | Define subnets  | ❌      | 26.02.2025 | 26.02.2025      |       |
+| Research workflow integration                                     | research automation and CI/CD workflows                | Identify best practices for seamless integration | ❌      | 26.02.2025 | ---             |    |
+| Research Terraform GitHub → ECR                                   | Explore Terraform configurations for automating ECR setup | Understand security and IAM role requirements    | ❌      | 26.02.2025 | ---             |         |
+| Demo workflow pushing simple Hello World image into AWS ECR       | Implement a basic workflow for container image deployment | Validate successful push to AWS ECR              | ❌      | ---          | ---             |       |
+| Demo "Hello World Image" to ECS task accessible via public subnet | Deploy and test a containerized app on ECS                | Ensure public accessibility          | ❌      | ---      | ---             |         |
+
+### Weekly Summary - 24.02.2025 - 02.03.2025 - Weekly Results
+### Weekly Summary - 24.02.2025 - 02.03.2025 - Problems
+### Weekly Summary - 24.02.2025 - 02.03.2025 - Open Questions
