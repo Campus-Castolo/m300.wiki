@@ -14,7 +14,7 @@
 
 
 ### [Week 1 - 17.02.2025 - 23.02.2025](https://github.com/Campus-Castolo/m300/wiki/Week-1-%E2%80%90-17.02.2025-%E2%80%90-23.02.2025)
-### [Week 2](https://github.com/Rayleeigh/m300/wiki/week-2)
+### [Week 2 24.02.2025 - 02.03.2025](https://github.com/Rayleeigh/m300/wiki/week-2)
 ### [Week 3](https://github.com/Rayleeigh/m300/wiki/week-3)
 ### [Week 4](https://github.com/Rayleeigh/m300/wiki/week-4)
 ### [Week 5](https://github.com/Rayleeigh/m300/wiki/week-5)
