@@ -1,7 +1,7 @@
 # Week 1 - 17.02.2025 - 23.02.2025
 Tasks and experiences gained from week 1, spanning from the 17.02 till the 23.02.2025
 
-## Task list
+## Week 1 ‐ 17.02.2025 ‐ 23.02.2025 - Task list
 
 | Task                                   | Description                                                      | Notes                                              | Status | Start Date | Completion Date | Hours Needed |
 |----------------------------------------|------------------------------------------------------------------|---------------------------------------------------|--------|------------|----------------|--------------|
