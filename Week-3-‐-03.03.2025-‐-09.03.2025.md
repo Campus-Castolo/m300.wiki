@@ -52,6 +52,8 @@ Created a VPC today with the following specifications:
 ### Daily Log [dd.mm.yyyy] - Daily Results
 ### Daily Log [dd.mm.yyyy] - Problems
 ### Daily Log [dd.mm.yyyy] - Used Resources
+- [Amazon AWS guide using Terraform with GitHub Actions](https://docs.aws.amazon.com/prescriptive-guidance/latest/patterns/build-and-push-docker-images-to-amazon-ecr-using-github-actions-and-terraform.html#:~:text=This%20pattern%20explains%20how%20you%20can%20create%20reusable,your%20Dockerfiles%20by%20using%20Terraform%20and%20GitHub%20Actions.)
+
 ### Daily Log [dd.mm.yyyy] - Exercise
 
 ---
