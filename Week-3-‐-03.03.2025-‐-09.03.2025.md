@@ -235,7 +235,7 @@ In the end I settled for the most efficient and simple solution; Rebuilding the 
 - [WordPress Official Repository](https://github.com/wordpress/wordpress)
 
 ### Daily Log 06.03.2025 - Exercise
-
+Creating the Dockerfile was a exercise
 
 ---
 
