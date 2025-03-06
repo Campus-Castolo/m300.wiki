@@ -87,10 +87,51 @@ Try out a GitHub Workflow of publishing a HTML-site onto GitHub pages, this is h
 | Play around with test wordpress docker compose                                                | ✅      | 05.03.2025 | 05.03.2025      | 2 hrs        |
 
 ### Daily Log 04.03.2025 - Summary
+I have played around a bit with docker compose, by trying setup a Wordpress standalone without a DB to simulate how it would be in the Cloud environment since the WordPress container would be standalone and then after be connected to the Amazon Relational Database Service.
+I did work flawlessly so I also tried out docker swarm since I wanted to use secrets within the docker compose.
+> note: docker secrets are only available for use when using a stack, this simply means using docker swarm technology
 
+To create a docker secrets execute the following command:
+```bash
+echo "SECRET VALUE" | docker secret create DOCKER_SECRET_NAME
+```
+
+then to use this in a `docker-compose.yaml` you have to implement it the following way:
+```yaml
+version: '3.1'
+
+services:
+  wordpress:
+    image: wordpress:latest
+    volumes:
+      - wp_data:/var/www/html
+    ports:
+      - 8080:80
+    restart: always
+    environment:
+      - WORDPRESS_DB_HOST=db
+      - WORDPRESS_DB_USER_FILE=/run/secrets/wp_db_user
+      - WORDPRESS_DB_PASSWORD_FILE=/run/secrets/wp_db_password
+      - WORDPRESS_DB_NAME_FILE=/run/secrets/wp_db_name
+    secrets:
+      - wp_db_user
+      - wp_db_password
+      - wp_db_name
+
+volumes:
+  wp_data:
+
+secrets:
+  wp_db_user:
+    external: true
+  wp_db_password:
+    external: true
+  wp_db_name:
+    external: true
+```
+> this is a example wordpress docker-compose minus the db service part
 
 ### Daily Log 04.03.2025 - Daily Results
-
 
 ### Daily Log 04.03.2025 - Problems
 
