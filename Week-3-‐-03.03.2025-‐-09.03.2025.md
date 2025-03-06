@@ -64,6 +64,7 @@ No problems occured simply less time as assumed as well I was a bit distracted t
 Today I have spent the bulk of my time researching how to even use Terraform, for me its difficult since its my first time using or even encountering Terraform so I watched alot of videos on Terraform learning — What is Terraform, what is it used for and how does it work in conjuction with AWS
 
 ### Daily Log 04.03.2025 - Daily Results
+- [📃Terraform](https://github.com/Campus-Castolo/m300/wiki/Terraform)
 
 ### Daily Log 04.03.2025 - Problems
 
