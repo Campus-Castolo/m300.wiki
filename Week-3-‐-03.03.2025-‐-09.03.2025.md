@@ -5,10 +5,10 @@
 | Task                                                              | Description                                                                              | Notes                                                                                         | Status | Start Date | Completion Date | Hours Needed |
 |-------------------------------------------------------------------|------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|--------|------------|-----------------|--------------|
 | Setup VPC in AWS                                                  | Create a Virtual Private Cloud for project infrastructure                                | Define subnets                                                                                | ✅      | 26.02.2025 | ---             | ---          |
-| Research workflow integration                                     | research automation and CI/CD workflows                                                  | Identify best practices for seamless integration                                              | 💡      | 26.02.2025 | ---             | ---          |
-| Research Terraform GitHub → ECR                                   | Explore Terraform configurations for automating ECR setup & Understand what Terraform is | Understand Terraform and teamplay with ECR                                                    | 💡      | 26.02.2025 | ---             | ---          |
+| Research workflow integration                                     | research automation and CI/CD workflows                | no notes | ✅      | 26.02.2025 | 04.03.2025             |  3 hrs  |
+| Research Terraform GitHub → ECR                                   | Explore Terraform configurations for automating ECR setup | no notes    | ✅      | 26.02.2025 | 04.03.2025             | 2 hrs        |
 | Make custom WordPress Dockerfile                                  | Create custom WordPress Dockerfile, for push to ECR                                      | Create Dockerfile with additional funciton like setup script for automatic startup of plugins | ✅      | 05.03.2025 | 06.03.2025      | 5 hrs        |
-| Recap docker                                                      | revise basics of docker-compose and dockerfile                                           | Play around with test worfpress docker compose                                                | ✅      | 05.03.2025 | 05.03.2025      | 2 hrs        |
+| Recap docker                                                      | revise basics of docker-compose and dockerfile                                           | Play around with test wordpress docker compose                                                | ✅      | 05.03.2025 | 05.03.2025      | 2 hrs        |
 | Demo workflow pushing simple Hello World image into AWS ECR       | Implement a basic workflow for container image deployment                                | Validate successful push to AWS ECR                                                           | ❌      | ---        | ---             | ---          |
 | Demo "Hello World Image" to ECS task accessible via public subnet | Deploy and test a containerized app on ECS                                               | Ensure public accessibility                                                                   | ❌      | ---        | ---             | ---          |
 
@@ -21,7 +21,7 @@ The daily activities of monday 03.03.2025
 
 | Task                                                              | Description                                               | Notes                                            | Status | Start Date | Completion Date | Hours Needed |
 |-------------------------------------------------------------------|-----------------------------------------------------------|--------------------------------------------------|--------|------------|-----------------|--------------|
-| Setup VPC in AWS                                                  | Create a Virtual Private Cloud for project infrastructure | Define subnets  | ✅      | 26.02.2025 | 03.03.2025      | 0.5 hour      |
+| Setup VPC in AWS                                                  | Create a Virtual Private Cloud for project infrastructure | Define subnets  | ✅      | 26.02.2025 | 03.03.2025      | 0.5 hrs      |
 | Research workflow integration                                     | research automation and CI/CD workflows                | Identify best practices for seamless integration | 💡      | 26.02.2025 | ---             |  ---  |
 | Research Terraform GitHub → ECR                                   | Explore Terraform configurations for automating ECR setup | Understand security and IAM role requirements    | 💡      | 26.02.2025 | ---             |   ---      |
 
@@ -58,8 +58,8 @@ Create VPC
 
 | Task                                                              | Description                                               | Notes                                            | Status | Start Date | Completion Date | Hours Needed |
 |-------------------------------------------------------------------|-----------------------------------------------------------|--------------------------------------------------|--------|------------|-----------------|--------------|
-| Research workflow integration                                     | research automation and CI/CD workflows                | no notes | ✅      | 26.02.2025 | 04.03.2025             |  3 hours  |
-| Research Terraform GitHub → ECR                                   | Explore Terraform configurations for automating ECR setup | no notes    | ✅      | 26.02.2025 | 04.03.2025             | 2 hours        |
+| Research workflow integration                                     | research automation and CI/CD workflows                | no notes | ✅      | 26.02.2025 | 04.03.2025             |  3 hrs  |
+| Research Terraform GitHub → ECR                                   | Explore Terraform configurations for automating ECR setup | no notes    | ✅      | 26.02.2025 | 04.03.2025             | 2 hrs        |
 
 ### Daily Log 04.03.2025 - Summary
 Today I have spent the bulk of my time researching how to even use Terraform, for me its difficult since its my first time using or even encountering Terraform so I watched alot of videos on Terraform learning — What is Terraform, what is it used for and how does it work in conjuction with AWS.
@@ -79,10 +79,29 @@ Try out a GitHub Workflow of publishing a HTML-site onto GitHub pages, this is h
 
 ---
 
-## Weekly Summary [dd.mm.yyyy - dd.mm.yyyy]
+## Daily Log 04.03.2025
+### Daily Log 04.03.2025 - Activity
+
 | Task                                                              | Description                                               | Notes                                            | Status | Start Date | Completion Date | Hours Needed |
 |-------------------------------------------------------------------|-----------------------------------------------------------|--------------------------------------------------|--------|------------|-----------------|--------------|
-| Play around with test worfpress docker compose                                                | ✅      | 05.03.2025 | 05.03.2025      | 2 hrs        |
+| Play around with test wordpress docker compose                                                | ✅      | 05.03.2025 | 05.03.2025      | 2 hrs        |
+
+### Daily Log 04.03.2025 - Summary
+
+
+### Daily Log 04.03.2025 - Daily Results
+
+
+### Daily Log 04.03.2025 - Problems
+
+### Daily Log 04.03.2025 - Used Resources
+
+### Daily Log 04.03.2025 - Exercise
+
+
+---
+
+## Weekly Summary [dd.mm.yyyy - dd.mm.yyyy]
 
 ### Weekly Summary [dd.mm.yyyy - dd.mm.yyyy] - Activity
 ### Weekly Summary [dd.mm.yyyy - dd.mm.yyyy] - Weekly Results
