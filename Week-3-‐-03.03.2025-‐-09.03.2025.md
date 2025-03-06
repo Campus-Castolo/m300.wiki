@@ -61,10 +61,12 @@ No problems occured simply less time as assumed as well I was a bit distracted t
 | Research Terraform GitHub → ECR                                   | Explore Terraform configurations for automating ECR setup | Understand security and IAM role requirements    | ✅      | 26.02.2025 | ---             |   ---      |
 
 ### Daily Log 04.03.2025 - Summary
-Today I have spent the bulk of my time researching how to even use Terraform, for me its difficult since its my first time using or even encountering Terraform so I watched alot of videos on Terraform learning — What is Terraform, what is it used for and how does it work in conjuction with AWS
+Today I have spent the bulk of my time researching how to even use Terraform, for me its difficult since its my first time using or even encountering Terraform so I watched alot of videos on Terraform learning — What is Terraform, what is it used for and how does it work in conjuction with AWS.
+Also did research into GitHub Workflows and experimenting with creating a few workflows these workflows are displayed are documented on the WikiPage.
 
 ### Daily Log 04.03.2025 - Daily Results
 - [📃Terraform Documentation | m300 Wiki](https://github.com/Campus-Castolo/m300/wiki/Terraform)
+- [📃GitHub Actions Workflow Documentation | m300 Wiki](https://github.com/Campus-Castolo/m300/wiki/GitHub-Actions-%7C-Workflow)
 
 ### Daily Log 04.03.2025 - Problems
 
