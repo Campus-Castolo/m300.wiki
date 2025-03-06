@@ -43,24 +43,41 @@ Created a VPC today with the following specifications:
 ![image](https://github.com/user-attachments/assets/06db6892-fdc4-4a3a-923b-5780c3dd5f05)
 
 ### Daily Log 03.03.2025 - Problems
+No problems occured simply less time as assumed as well I was a bit distracted today, so doing work was very difficult
+
 ### Daily Log 03.03.2025 - Used Resources
+
+
 ### Daily Log 03.03.2025 - Exercise
 
 ---
 
-## Daily Log [dd.mm.yyyy]
-### Daily Log [dd.mm.yyyy] - Activity
-### Daily Log [dd.mm.yyyy] - Summary
-### Daily Log [dd.mm.yyyy] - Daily Results
-### Daily Log [dd.mm.yyyy] - Problems
-### Daily Log [dd.mm.yyyy] - Used Resources
+## Daily Log 04.03.2025
+### Daily Log 04.03.2025 - Activity
+
+| Task                                                              | Description                                               | Notes                                            | Status | Start Date | Completion Date | Hours Needed |
+|-------------------------------------------------------------------|-----------------------------------------------------------|--------------------------------------------------|--------|------------|-----------------|--------------|
+| Research workflow integration                                     | research automation and CI/CD workflows                | Identify best practices for seamless integration | 💡      | 26.02.2025 | ---             |  ---  |
+| Research Terraform GitHub → ECR                                   | Explore Terraform configurations for automating ECR setup | Understand security and IAM role requirements    | 💡      | 26.02.2025 | ---             |   ---      |
+
+### Daily Log 04.03.2025 - Summary
+Today I have spent the bulk of my time researching how to even use Terraform, for me its difficult since its my first time using or even encountering Terraform so I watched alot of videos on Terraform learning — What is Terraform, what is it used for and how does it work in conjuction with AWS
+
+### Daily Log 04.03.2025 - Daily Results
+
+### Daily Log 04.03.2025 - Problems
+
+### Daily Log 04.03.2025 - Used Resources
 - [Amazon AWS guide using Terraform with GitHub Actions](https://docs.aws.amazon.com/prescriptive-guidance/latest/patterns/build-and-push-docker-images-to-amazon-ecr-using-github-actions-and-terraform.html#:~:text=This%20pattern%20explains%20how%20you%20can%20create%20reusable,your%20Dockerfiles%20by%20using%20Terraform%20and%20GitHub%20Actions.)
 
-### Daily Log [dd.mm.yyyy] - Exercise
+### Daily Log 04.03.2025 - Exercise
 
 ---
 
 ## Weekly Summary [dd.mm.yyyy - dd.mm.yyyy]
+
+| Play around with test worfpress docker compose                                                | ✅      | 05.03.2025 | 05.03.2025      | 2 hrs        |
+
 ### Weekly Summary [dd.mm.yyyy - dd.mm.yyyy] - Activity
 ### Weekly Summary [dd.mm.yyyy - dd.mm.yyyy] - Weekly Results
 ### Weekly Summary [dd.mm.yyyy - dd.mm.yyyy] - Problems
