@@ -231,6 +231,8 @@ As previously alluded to I had problems with building my own Dockerfile from scr
 In the end I settled for the most efficient and simple solution; Rebuilding the WordPress image 
 
 ### Daily Log 06.03.2025 - Used Resources
+- [WordPress Docker Compose | GitHub Repository Research](https://github.com/docker/awesome-compose/blob/master/official-documentation-samples/wordpress/README.md)
+- [WordPress Official Repository](https://github.com/wordpress/wordpress)
 
 ### Daily Log 06.03.2025 - Exercise
 
