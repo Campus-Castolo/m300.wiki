@@ -223,6 +223,12 @@ wp-build/
 ```
 
 ### Daily Log 06.03.2025 - Problems
+As previously alluded to I had problems with building my own Dockerfile from scratch. It did build the Docker image with no problems yet it had problems when actually running the docker image in a container. It deployed the WordPress fine and the ports where also accessible yet the problem was that no formular was received on the browser when trying to access it, this is understandably a major problem. I tried to troubleshoot for hours, I did the following things:
+* changing build distribution: maybe the underlying OS of the container wasn't quite up to the task
+* exposing different ports: exposing different ports for the container maybe some not properly deleted container still was running on the specified default ports.
+* Troubleshooting with AI: Using AI Models specifically trained for that use case didnt help
+* Additional Args during run command: When running `docker run` giving additional arguments like `--network` or `-v` and `db`
+In the end I settled for the most efficient and simple solution; Rebuilding the WordPress image 
 
 ### Daily Log 06.03.2025 - Used Resources
 
