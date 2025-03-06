@@ -2,7 +2,7 @@
 <body>
 <!--StartFragment--><html><head></head><body><p>Absolutely! Here’s a breakdown of <strong>Terraform</strong>, what it’s used for, and how it works with <strong>AWS</strong> — explained clearly.</p>
 <hr>
-<h3>🔹 What is Terraformd?</h3>
+<h3>🔹 What is Terraform?</h3>
 <p>Terraform is an <strong>Infrastructure as Code (IaC)</strong> tool developed by <strong>HashiCorp</strong>. It allows you to <strong>define, manage, and provision cloud infrastructure using configuration files</strong> written in a simple, human-readable language called <strong>HCL (HashiCorp Configuration Language)</strong>.</p>
 <hr>
 <h3>🔹 What is Terraform Used For?</h3>
@@ -93,4 +93,5 @@ State Management | Tracks deployed resources in a state file
 <hr>
 <p>Want me to show you a <strong>full example project for AWS using Terraform</strong>, like a simple WordPress site or app setup?</p></body></html><!--EndFragment-->
 </body>
+<h6>last revised 04.03.2025: renamed page</h6>
 </html>
