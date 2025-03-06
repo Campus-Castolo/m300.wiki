@@ -132,13 +132,37 @@ secrets:
 > this is a example wordpress docker-compose minus the db service part
 
 ### Daily Log 04.03.2025 - Daily Results
+- [📃 Docker Compose example](https://github.com/Campus-Castolo/m300/wiki/Docker%E2%80%90Compose)
 
 ### Daily Log 04.03.2025 - Problems
+No problems occured
 
 ### Daily Log 04.03.2025 - Used Resources
+- [Docker Compose Guide | Docker Hub](https://docs.docker.com/compose/intro/compose-application-model/)
 
 ### Daily Log 04.03.2025 - Exercise
+![image](https://github.com/user-attachments/assets/a8795973-4084-4e9b-b994-291fd4de87a8)
+```bash
+docker compose -f docker-compose-wordpress.yaml up
+```
 
+```yaml
+services:
+  wordpress:
+    image: wordpress:latest
+    volumes:
+      - wp_data:/var/www/html
+    ports:
+      - 8080:80
+    restart: always
+    environment:
+      - WORDPRESS_DB_HOST=db
+      - WORDPRESS_DB_USER=wpuser
+      - WORDPRESS_DB_PASSWORD=genericaahpassword
+      - WORDPRESS_DB_NAME=wp
+volumes:
+  wp_data:
+```
 
 ---
 
