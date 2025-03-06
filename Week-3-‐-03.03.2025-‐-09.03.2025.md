@@ -85,8 +85,7 @@ Try out a GitHub Workflow of publishing a HTML-site onto GitHub pages, this is h
 | Task                                                              | Description                                               | Notes                                            | Status | Start Date | Completion Date | Hours Needed |
 |-------------------------------------------------------------------|-----------------------------------------------------------|--------------------------------------------------|--------|------------|-----------------|--------------|
 | Recap docker                                                      | revise basics of docker-compose and dockerfile                                           | Play around with test wordpress docker compose                                                | ✅      | 05.03.2025 | 05.03.2025      | 2 hrs        |
-| Create Dockerfile with additional funciton like setup script for automatic startup of plugins | 🛠️      | 05.03.2025 | ---             | ---        |
-| Recap docker                                                      | revise basics of docker-compose and dockerfile     
+| Make custom WordPress Dockerfile                                  | Create custom WordPress Dockerfile, for push to ECR                                      | Create Dockerfile with additional funciton like setup script for automatic startup of plugins | 🛠️      | 05.03.2025 | ---      | ---        |
 
 ### Daily Log 05.03.2025 - Summary
 I have played around a bit with docker compose, by trying setup a Wordpress standalone without a DB to simulate how it would be in the Cloud environment since the WordPress container would be standalone and then after be connected to the Amazon Relational Database Service.
@@ -137,7 +136,7 @@ secrets:
 - [📃 Docker Compose example](https://github.com/Campus-Castolo/m300/wiki/Docker%E2%80%90Compose)
 
 ### Daily Log 05.03.2025 - Problems
-No problems occured
+problems occured with dockerfile building own image, it runs successfully no errors during build process but it wont show anything, need to revise next day 06.03.2025.
 
 ### Daily Log 05.03.2025 - Used Resources
 - [Docker Compose Guide | Docker Hub](https://docs.docker.com/compose/intro/compose-application-model/)
@@ -165,6 +164,70 @@ services:
 volumes:
   wp_data:
 ```
+---
+
+## Daily Log 06.03.2025
+### Daily Log 06.03.2025 - Activity
+| Task                                                              | Description                                               | Notes                                            | Status | Start Date | Completion Date | Hours Needed |
+|-------------------------------------------------------------------|-----------------------------------------------------------|--------------------------------------------------|--------|------------|-----------------|--------------|
+| Make custom WordPress Dockerfile                                  | Create custom WordPress Dockerfile, for push to ECR                                      | Create Dockerfile with additional funciton like setup script for automatic startup of plugins | ✅      | 05.03.2025 | 06.03.2025      | 5 hrs        |
+
+### Daily Log 06.03.2025 - Summary
+I initially wanted to build the Dockerfile completly from scratch meaning, cloning the official wordpress repository and make a Dockerfile that provisions everything that way, however I quickly realized that this wont work in the long run since that in itself is a whole project. So I opted for the most efficient solution; Making a Dockerfile based on the official WordPress docker image, and making modification upon that. These modifications include automatic installation of plugins and their activation triggered by `wp-setup.sh`
+
+### Daily Log 06.03.2025 - Daily Results
+![image](https://github.com/user-attachments/assets/6e5b6795-d586-4574-b52d-39cad2b444eb)
+This is the WordPress container running on `localhost:8080` as said it doesn't have a database attached to it.¨
+The Dockerfile is quite simply built:
+```Dockerfile
+# Start from the official WordPress image
+FROM wordpress:latest
+
+# Example: Copy custom plugins or themes (adjust paths as needed)
+COPY ./plugins /var/www/html/wp-content/plugins/
+COPY ./themes /var/www/html/wp-content/themes/
+
+# Example: Set recommended PHP settings (optional)
+RUN echo "upload_max_filesize=64M" >> /usr/local/etc/php/conf.d/uploads.ini \
+    && echo "post_max_size=64M" >> /usr/local/etc/php/conf.d/uploads.ini
+
+# Install wp-cli for plugin activation (optional step if you want pre-activation)
+RUN curl -O https://raw.githubusercontent.com/wp-cli/builds/gh-pages/phar/wp-cli.phar && \
+    chmod +x wp-cli.phar && \
+    mv wp-cli.phar /usr/local/bin/wp
+
+# Copy a helper script to pre-activate plugins
+COPY wp-setup.sh /docker-entrypoint-initwp.d/
+
+# Ensure script has execution permissions
+RUN chmod +x /docker-entrypoint-initwp.d/wp-setup.sh
+
+# Set correct permissions (optional)
+RUN chown -R www-data:www-data /var/www/html/wp-content
+
+# Expose Port
+EXPOSE 80
+```
+> note: all plugins and themes as well as the helper script must be in the same directory see following file tree for further understanding
+
+```bash
+wp-build/
+├── Dockerfile
+├── wp-setup.sh
+├── plugins/
+│   ├── plugin1/
+│   ├── plugin2/
+├── themes/
+│   ├── theme1/
+│   ├── theme2/
+```
+
+### Daily Log 06.03.2025 - Problems
+
+### Daily Log 06.03.2025 - Used Resources
+
+### Daily Log 06.03.2025 - Exercise
+
 
 ---
 
