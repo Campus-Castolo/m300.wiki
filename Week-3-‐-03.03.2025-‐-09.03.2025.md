@@ -79,14 +79,14 @@ Try out a GitHub Workflow of publishing a HTML-site onto GitHub pages, this is h
 
 ---
 
-## Daily Log 04.03.2025
-### Daily Log 04.03.2025 - Activity
+## Daily Log 05.03.2025
+### Daily Log 05.03.2025 - Activity
 
 | Task                                                              | Description                                               | Notes                                            | Status | Start Date | Completion Date | Hours Needed |
 |-------------------------------------------------------------------|-----------------------------------------------------------|--------------------------------------------------|--------|------------|-----------------|--------------|
 | Play around with test wordpress docker compose                                                | ✅      | 05.03.2025 | 05.03.2025      | 2 hrs        |
 
-### Daily Log 04.03.2025 - Summary
+### Daily Log 05.03.2025 - Summary
 I have played around a bit with docker compose, by trying setup a Wordpress standalone without a DB to simulate how it would be in the Cloud environment since the WordPress container would be standalone and then after be connected to the Amazon Relational Database Service.
 I did work flawlessly so I also tried out docker swarm since I wanted to use secrets within the docker compose.
 > note: docker secrets are only available for use when using a stack, this simply means using docker swarm technology
@@ -131,16 +131,16 @@ secrets:
 ```
 > this is a example wordpress docker-compose minus the db service part
 
-### Daily Log 04.03.2025 - Daily Results
+### Daily Log 05.03.2025 - Daily Results
 - [📃 Docker Compose example](https://github.com/Campus-Castolo/m300/wiki/Docker%E2%80%90Compose)
 
-### Daily Log 04.03.2025 - Problems
+### Daily Log 05.03.2025 - Problems
 No problems occured
 
-### Daily Log 04.03.2025 - Used Resources
+### Daily Log 05.03.2025 - Used Resources
 - [Docker Compose Guide | Docker Hub](https://docs.docker.com/compose/intro/compose-application-model/)
 
-### Daily Log 04.03.2025 - Exercise
+### Daily Log 05.03.2025 - Exercise
 ![image](https://github.com/user-attachments/assets/a8795973-4084-4e9b-b994-291fd4de87a8)
 ```bash
 docker compose -f docker-compose-wordpress.yaml up
