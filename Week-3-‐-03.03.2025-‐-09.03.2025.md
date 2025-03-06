@@ -84,7 +84,7 @@ Try out a GitHub Workflow of publishing a HTML-site onto GitHub pages, this is h
 
 | Task                                                              | Description                                               | Notes                                            | Status | Start Date | Completion Date | Hours Needed |
 |-------------------------------------------------------------------|-----------------------------------------------------------|--------------------------------------------------|--------|------------|-----------------|--------------|
-| Play around with test wordpress docker compose                                                | ✅      | 05.03.2025 | 05.03.2025      | 2 hrs        |
+| Recap docker                                                      | revise basics of docker-compose and dockerfile                                           | Play around with test wordpress docker compose                                                | ✅      | 05.03.2025 | 05.03.2025      | 2 hrs        |
 | Create Dockerfile with additional funciton like setup script for automatic startup of plugins | 🛠️      | 05.03.2025 | ---             | ---        |
 | Recap docker                                                      | revise basics of docker-compose and dockerfile     
 
