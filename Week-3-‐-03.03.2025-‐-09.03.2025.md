@@ -239,6 +239,27 @@ Creating the Dockerfile was a exercise
 
 ---
 
+## Daily Log 09.03.2025
+The daily activities of 09.03.2025
+
+### Daily Log 09.03.2025 - Activity
+| Task                                                              | Description                                                                              | Notes                                                                                         | Status | Start Date | Completion Date | Hours Needed |
+|-------------------------------------------------------------------|------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|--------|------------|-----------------|--------------|
+| Validate successful push to AWS ECR                                                           | ❌      | ---        | ---             | ---          |
+| Demo "Hello World Image" to ECS task accessible via public subnet | Deploy and test a containerized app on ECS                                               | Ensure public accessibility                                                                   | ❌      | ---        | ---             | ---          |
+
+### Daily Log 09.03.2025 - Summary
+
+### Daily Log 09.03.2025 - Daily Results
+
+### Daily Log 09.03.2025 - Problems
+
+### Daily Log 09.03.2025 - Used Resources
+
+### Daily Log 09.03.2025 - Exercise
+
+---
+
 ## Weekly Summary [dd.mm.yyyy - dd.mm.yyyy]
 
 ### Weekly Summary [dd.mm.yyyy - dd.mm.yyyy] - Activity
