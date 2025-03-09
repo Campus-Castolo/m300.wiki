@@ -245,7 +245,7 @@ The daily activities of 09.03.2025
 ### Daily Log 09.03.2025 - Activity
 | Task                                                              | Description                                                                              | Notes                                                                                         | Status | Start Date | Completion Date | Hours Needed |
 |-------------------------------------------------------------------|------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|--------|------------|-----------------|--------------|
-| Validate successful push to AWS ECR                                                           | ❌      | ---        | ---             | ---          |
+| Demo workflow pushing simple Hello World image into AWS ECR       | Implement a basic workflow for container image deployment                                | Validate successful push to AWS ECR                                                           | ❌      | ---        | ---             | ---          |
 | Demo "Hello World Image" to ECS task accessible via public subnet | Deploy and test a containerized app on ECS                                               | Ensure public accessibility                                                                   | ❌      | ---        | ---             | ---          |
 
 ### Daily Log 09.03.2025 - Summary
