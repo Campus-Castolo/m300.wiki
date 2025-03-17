@@ -21,33 +21,22 @@ The daily activities of 17.03.2025
 | Semantic Tagging of Docker Image                               | Implement a script that semantically tags ECR Image upon successful build | Modify Workflow and Create Helper Script | ✅      | 17.03.2025 | 17.03.2025      | 2 Hrs        |
 
 ### Daily Log 17.03.2025 - Summary
-Weekly Update
-
 Today, I had significant catching up to do, as I was out sick for the entirety of last week.
-
-Workflow Completion and Adjustments
 
 I successfully completed and adjusted the workflow initially pushed to the repository in Week 3. This process was challenging, and I'll elaborate on the difficulties below.
 
-Docker Image and Semantic Versioning
-
 After pushing the modified Docker image, I implemented a helper script that automatically manages semantic tagging based on specific Git commit messages:
-
 ```Text
 [M] = Major: Updates from 1.0.0 → 2.0.0
 [m] = Minor: Updates from 1.1.0 → 1.2.0
 [p] = Patch: Updates from 1.1.1 → 1.1.2
 ```
-
 Example:If the current Docker image version is 1.0.0 and I commit to the main branch with the message:
 ```Text
 new release [M]
 ```
 This triggers the workflow, building and pushing a new Docker image to ECR, updating the version to 2.0.0.
-
 However, this implementation encountered a minor issue, which I'll detail further below.
-
-
 
 ### Daily Log 17.03.2025 - Daily Results
 
