@@ -35,16 +35,14 @@ After pushing the modified Docker image, I implemented a helper script that auto
 
 ```Text
 [M] = Major: Updates from 1.0.0 → 2.0.0
-
 [m] = Minor: Updates from 1.1.0 → 1.2.0
-
 [p] = Patch: Updates from 1.1.1 → 1.1.2
 ```
 
 Example:If the current Docker image version is 1.0.0 and I commit to the main branch with the message:
-
+```Text
 new release [M]
-
+```
 This triggers the workflow, building and pushing a new Docker image to ECR, updating the version to 2.0.0.
 
 However, this implementation encountered a minor issue, which I'll detail further below.
