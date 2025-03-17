@@ -265,16 +265,16 @@ I WAS SICK
 
 ---
 
-## Weekly Summary 03.03.2025 - 09.03.2025
+## Weekly Summary - 03.03.2025 - 09.03.2025
 
-### Weekly Summary 03.03.2025 - 09.03.2025 - Activity
+### Weekly Summary - 03.03.2025 - 09.03.2025 - Activity
 
 - Created and configured a Virtual Private Cloud (VPC) in AWS.
 - Conducted extensive research on CI/CD workflows, automation, and Terraform integration with GitHub for AWS ECR.
 - Revised and experimented with Docker Compose basics, creating standalone WordPress containers.
 - Developed and finalized a custom WordPress Dockerfile, including automation scripts for plugin setup and activation.
 
-### Weekly Summary 03.03.2025 - 09.03.2025 - Weekly Results
+### Weekly Summary - 03.03.2025 - 09.03.2025 - Weekly Results
 
 - Successfully established a fully functional AWS VPC:
   - IPv4 CIDR block: 10.0.0.0/16
@@ -286,12 +286,12 @@ I WAS SICK
 - Documented key findings on Terraform and GitHub Actions for further implementation.
 - Successfully built and tested a custom WordPress Docker image with integrated plugins and themes, ready for AWS ECR deployment.
 
-### Weekly Summary 03.03.2025 - 09.03.2025 - Problems
+### Weekly Summary - 03.03.2025 - 09.03.2025 - Problems
 
 - Initial Dockerfile setup from scratch encountered significant runtime issues, such as containers running without displaying content, despite no build errors.
 - Limited work progress on workflow demos due to illness toward the week's end, specifically from 09.03.2025 onwards.
 
-### Weekly Summary 03.03.2025 - 09.03.2025 - Open Questions
+### Weekly Summary - 03.03.2025 - 09.03.2025 - Open Questions
 
 - How to effectively resolve Docker container visibility issues when building from scratch?
 - Optimal method for seamless ECS task deployments and verification of public accessibility?
