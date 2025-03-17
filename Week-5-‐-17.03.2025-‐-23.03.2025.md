@@ -171,3 +171,7 @@ Also during the pushing to ECR I've made a mistake, by accedentally making the r
 None
 ### Daily Log 17.03.2025 - Exercise
 See Daily Results
+
+---
+
+###### last revised on 17.03.2025
