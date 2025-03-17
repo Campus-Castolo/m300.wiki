@@ -249,14 +249,19 @@ The daily activities of 09.03.2025
 | Demo "Hello World Image" to ECS task accessible via public subnet | Deploy and test a containerized app on ECS                                               | Ensure public accessibility                                                                   | ❌      | ---        | ---             | ---          |
 
 ### Daily Log 09.03.2025 - Summary
+I WAS SICK
 
 ### Daily Log 09.03.2025 - Daily Results
+I WAS SICK
 
 ### Daily Log 09.03.2025 - Problems
+I WAS SICK
 
 ### Daily Log 09.03.2025 - Used Resources
+I WAS SICK
 
 ### Daily Log 09.03.2025 - Exercise
+I WAS SICK
 
 ---
 
