@@ -156,8 +156,18 @@ echo "$NEW_VERSION" > "$VERSION_FILE"
 echo "$NEW_VERSION"
 ```
 
+![image](https://github.com/user-attachments/assets/ec3204ab-b52b-44d8-b15e-d75abb17cbda)
+
 ### Daily Log 17.03.2025 - Problems
+During the building of the Workflow problems arose with the authentication. It kept saying `invalid access token` so I searched for possible solutions on the Internet on StackOverflow to no avail, so I thought about it logically, since this is not a normal AWS Environment maybe I need to add another environment_secret so I looked under the: 
+```text
+Vocareum page > AWS Details > AWS CLI > SHOW
+```
+and then look you usually need `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` also you need to define `region`. Now under the AWS Learner lab you have one more enviornment variable that is `AWS_SESSION_TOKEN` also you always need to regenerate and newly setup these secrets since the AWS learner lab doesn't run 24/7 and after each restart or shutdown the secrets get regenerated.
+
+Also during the pushing to ECR I've made a mistake, by accedentally making the repository imutable making it impossible to have a latest tag that gets constantly overwritten by the newest release.
 
 ### Daily Log 17.03.2025 - Used Resources
-
+None
 ### Daily Log 17.03.2025 - Exercise
+See Daily Results
