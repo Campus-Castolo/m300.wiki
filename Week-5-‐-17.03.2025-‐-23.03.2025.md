@@ -21,14 +21,20 @@ The daily activities of 17.03.2025
 | Semantic Tagging of Docker Image                               | Implement a script that semantically tags ECR Image upon successful build | Modify Workflow and Create Helper Script | ✅      | 17.03.2025 | 17.03.2025      | 2 Hrs        |
 
 ### Daily Log 17.03.2025 - Summary
-Today I had a lot of catching up to do, especially since I was sick the last week in its entirity.
-So today I completed the Workflow I pushed to repository in week 3, and adjusted accordingly. It was quite a hastle but I'll explain down below why that was the case.
-After the successful pushing of the modified docker image I implemented a helper script that semantic tagging based on git commit messages:
-[M] = MAJOR = 1.0.0 --> 2.0.0
-[m] = minor = 1.1.0 --> 1.2.0
-[p] = patch = 1.1.1 --> 1.1.2
+# Catching Up After a Week of Sickness
 
-so for example if i have `docker image name` with the version `1.0.0` If i commit a change onto main with the commit message `new release [M]` this will trigger the workflow and will push the new docker build onto ECR now new `docker image name` with the version `2.0.0` this also came with a slight problem, explained down below.
+Today, I had a lot of catching up to do, especially since I was sick for an entire week. One of the key tasks I completed was finalizing the workflow I initially pushed to the repository in **week 3** and making the necessary adjustments. This process turned out to be quite a hassle, and I'll explain why below.
+
+After successfully pushing the modified Docker image, I implemented a **helper script** for semantic tagging based on Git commit messages. This script ensures that versioning follows a structured format:
+
+- **[M] = MAJOR** → `1.0.0` → `2.0.0`
+- **[m] = minor** → `1.1.0` → `1.2.0`
+- **[p] = patch** → `1.1.1` → `1.1.2`
+
+Example:
+If I have a Docker image named `docker-image-name` with the version `1.0.0`, and I commit a change to the `main` branch with the message:
+
+
 
 ### Daily Log 17.03.2025 - Daily Results
 
