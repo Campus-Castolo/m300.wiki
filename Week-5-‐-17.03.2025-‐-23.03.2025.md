@@ -174,4 +174,21 @@ See Daily Results
 
 ---
 
+## Daily Log 20.03.2025
+
+### Daily Log 20.03.2025 - Activities
+| Task                                                           | Description                                                               | Notes                                    | Status | Start Date | Completion Date | Hours Needed |
+|----------------------------------------------------------------|---------------------------------------------------------------------------|------------------------------------------|--------|------------|-----------------|--------------|
+| Implementing Terraform file for automated setup Infrastructure | Setup automated infrastructure by utilizing Terraform, VPC, RDS etc.      | ---                                      | ❌      | ---        | ---             | ---          |
+
+### Daily Log 20.03.2025 - Summary
+
+
+### Daily Log 20.03.2025 - Daily Results
+![image](https://github.com/user-attachments/assets/82cf753f-7793-4778-a53c-ecf8c55c8ae3)
+### Daily Log 20.03.2025 - Problems
+### Daily Log 20.03.2025 - Used Resources
+### Daily Log 20.03.2025 - Exercise
+
+
 ###### last revised on 17.03.2025
