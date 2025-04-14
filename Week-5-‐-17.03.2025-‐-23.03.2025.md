@@ -198,4 +198,57 @@ There was a problem at first, because I didnt know that you had to specify AWS_S
 ### Daily Log 20.03.2025 - Exercise
 None; See daily results
 
-###### last revised on 17.03.2025
+---
+
+## Weekly Summary - 17.03.2025 - 23.03.2025
+
+This week marked a significant step forward in the deployment pipeline of the WordPress infrastructure. After recovering from illness in the previous week, progress was resumed with renewed energy. Key focus areas included refining the GitHub Actions workflow for Docker image deployment and semantic versioning, as well as setting up infrastructure automation using Terraform. Troubleshooting was an integral part of the progress, especially regarding AWS credentials and ECR configuration within the AWS Learner Lab environment.
+
+---
+
+### Weekly Summary - 17.03.2025 - 23.03.2025 - Activity
+
+| Task                                                           | Description                                                               | Status | Completion Date | Hours Spent |
+|----------------------------------------------------------------|---------------------------------------------------------------------------|--------|------------------|-------------|
+| Workflow pushing WordPress Docker image into AWS ECR           | Implemented a basic CI workflow for building and pushing Docker images    | ✅      | 17.03.2025       | 2 Hrs       |
+| Semantic Tagging of Docker Image                               | Script and workflow to apply semantic versioning based on commit messages | ✅      | 17.03.2025       | 2 Hrs       |
+| Implementing Terraform file for automated setup Infrastructure | Automated setup of ECS, RDS, VPC, Security Groups, Routing Tables         | ✅      | 20.03.2025       | 4 Hrs       |
+| Using Docker Image in an ECS Task and making it accessible     | Make the deployed WordPress publicly accessible                           | 🛠️      | ---              | ---         |
+| Terraform test for EC2                                         | A test run for Terraform EC2 deployment                                   | ⏩      | SKIPPED          | SKIPPED     |
+
+---
+
+### Weekly Summary - 17.03.2025 - 23.03.2025 - Weekly Results
+
+- **GitHub Actions Workflow** was successfully implemented to build, tag, and push WordPress Docker images to ECR.
+- **Semantic Versioning** system was created using a helper script and GitHub workflow integration:
+  - `[M]` for major
+  - `[m]` for minor
+  - `[p]` for patch updates.
+- **Terraform Infrastructure Setup** for ECS Cluster, RDS Instance, VPC, and Security Groups was successfully completed.
+- Used an [IaC validator](https://validiac.com/) to ensure Terraform code quality.
+- Gained deeper understanding of required AWS credentials in the Learner Lab environment.
+
+---
+
+### Weekly Summary - 17.03.2025 - 23.03.2025 - Problems
+
+- Encountered **"Invalid access token"** errors when pushing to ECR.
+  - **Cause**: AWS Learner Lab requires `AWS_SESSION_TOKEN` in addition to standard credentials.
+  - **Solution**: Regenerated and added all three AWS secrets (`AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`, and `AWS_SESSION_TOKEN`).
+- Mistakenly set ECR repository to **immutable**, which prevented overwriting the `latest` tag.
+- Initial confusion with **Terraform parameters** and security group configuration for ECS ↔ RDS communication.
+- Spent additional time debugging AWS IAM/session limitations due to ephemeral nature of Learner Lab environment.
+
+---
+
+### Weekly Summary - 17.03.2025 - 23.03.2025 - Open Questions
+
+- How can I **automate the removal** of older semantic image versions in ECR to manage storage?
+- Should the `latest` tag be maintained alongside semantic tags, or replaced with semantic-only tagging?
+- Is there a **Terraform best practice** to structure resources (e.g., modules or files) for long-term maintenance?
+- How can I **integrate AWS IAM roles** with Terraform for more secure and scalable infrastructure
+
+---
+
+###### last revised on 23.03.2025
