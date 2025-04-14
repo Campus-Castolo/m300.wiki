@@ -1,12 +1,12 @@
-# Week 3 - 17.03.2025 ‐ 23.03.2025
+# Week 5 - 17.03.2025 ‐ 23.03.2025
 
 ## Week 5 - 17.03.2025 ‐ 23.03.2025 - Task list
-| Task                                                           | Description                                                               | Notes                                    | Status | Start Date | Completion Date | Hours Needed |
-|----------------------------------------------------------------|---------------------------------------------------------------------------|------------------------------------------|--------|------------|-----------------|--------------|
+| Task                                                           | Description                                                               | Notes                                    | Status | Start Date | Completion Date | Hours Needed  |
+|----------------------------------------------------------------|---------------------------------------------------------------------------|------------------------------------------|--------|------------|-----------------|---------------|
 | Workflow pushing wordpress docker image into AWS ECR           | Implement a basic workflow for container image deployment                 | Validate successful push to AWS ECR      | ✅      | 17.03.2025 | 17.03.2025      | 2 Hrs        |
 | Semantic Tagging of Docker Image                               | Implement a script that semantically tags ECR Image upon successful build | Modify Workflow and Create Helper Script | ✅      | 17.03.2025 | 17.03.2025      | 2 Hrs        |
 | Using Docker Image in a ECS Task and make it accessible        | Making the WordPress Accessible over the internet (Publicly)              | ---                                      | 🛠️      | ---        | ---             | ---          |
-| Implementing a Terraform file for test                         | Terraform for automatic setup of EC2 instance to test out capability      | This is a test                           | ❌      | ---        | ---             | ---          |
+| Implementing a Terraform file for test                         | Terraform for automatic setup of EC2 instance to test out capability      | This is a test                           | ⏩      | SKIPPED    | SKIPPED         | SKIPPED      |
 | Implementing Terraform file for automated setup Infrastructure | Setup automated infrastructure by utilizing Terraform, VPC, RDS etc.      | ---                                      | ❌      | ---        | ---             | ---          |
 
 ---
@@ -179,16 +179,23 @@ See Daily Results
 ### Daily Log 20.03.2025 - Activities
 | Task                                                           | Description                                                               | Notes                                    | Status | Start Date | Completion Date | Hours Needed |
 |----------------------------------------------------------------|---------------------------------------------------------------------------|------------------------------------------|--------|------------|-----------------|--------------|
-| Implementing Terraform file for automated setup Infrastructure | Setup automated infrastructure by utilizing Terraform, VPC, RDS etc.      | ---                                      | ❌      | ---        | ---             | ---          |
+| Implementing Terraform file for automated setup Infrastructure | Setup automated infrastructure by utilizing Terraform, VPC, RDS etc.      | ---                                      | ✅      | 20.03.2025        | 20.03.2025             | 4 Hours          |
 
 ### Daily Log 20.03.2025 - Summary
-
+Today I implemented a Terraform file for the automated setup of the cloud enviornment. I've made sure to include every service as well make some security groups and routing tables.
+It was a challenge for sure, since I didn't really know what parameters/values I had to give with the script but in the end I got there.
+I also had to make sure that the security groups are correctly configured so that the RDS instance can correctly communicate with the outside (ECS Cluster).
+I also validated the Terraform file with an [IaC Validator](https://validiac.com/)
 
 ### Daily Log 20.03.2025 - Daily Results
 ![image](https://github.com/user-attachments/assets/82cf753f-7793-4778-a53c-ecf8c55c8ae3)
+![Terraform file](/.old/.old.infrastructure.tf)
 ### Daily Log 20.03.2025 - Problems
+There was a problem at first, because I didnt know that you had to specify AWS_SESSION_TOKEN in the file but after I figured that out it went down smoothly.
 ### Daily Log 20.03.2025 - Used Resources
-### Daily Log 20.03.2025 - Exercise
+* [Terraform](https://www.terraform.io/)
 
+### Daily Log 20.03.2025 - Exercise
+None; See daily results
 
 ###### last revised on 17.03.2025
