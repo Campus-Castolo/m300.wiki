@@ -6,7 +6,7 @@
 | Confirm SNS Notifications for Alarms      | Test and verify SNS integration for CloudWatch alerts                 | Verified with email and logs                            | ✅      | 14.04.2025 | 14.04.2025      | 1 Hrs         |
 | Add ECR Lifecycle Policy                  | Automatically clean up old images from ECR                            | Keep 3 recent images + delete untagged                  | ✅      | 14.04.2025 | 14.04.2025      | 1.5 Hrs       |
 | Add RDS Snapshot Cleanup Automation       | Prevent excessive snapshot accumulation                              | Keep recent backups only                               | ✅      | 14.04.2025 | 14.04.2025      | 1.5 Hrs       |
-| Begin System Documentation                | Started creating Markdown-based documentation for infrastructure     | Includes structure overview, goals, and components      | ✅      | 14.04.2025 | 14.04.2025      | 2 Hrs         |
+| Begin System Documentation                | Started creating Markdown-based documentation for infrastructure     | Includes structure overview, goals, and components      | 💡      | 14.04.2025 | ---      | ---       |
 
 ---
 
@@ -18,7 +18,7 @@
 | SNS Alert + Email Notification   | Connected CloudWatch Alarms to SNS with email alerting                   | Confirmed working alert with test alarm          | ✅      | 14.04.2025 | 14.04.2025      | 1 Hrs        |
 | ECR Lifecycle Policy             | Created cleanup rules to manage Docker image retention                   | Applied to `m300` repo, tested via image push    | ✅      | 14.04.2025 | 14.04.2025      | 1.5 Hrs      |
 | RDS Snapshot Cleanup Lambda      | Extended backup Lambda to delete older snapshots                         | Ensures no long-term storage bloat               | ✅      | 14.04.2025 | 14.04.2025      | 1.5 Hrs      |
-| Infrastructure Documentation     | Started documenting the system in Markdown                               | Includes network, ECS, RDS, and automation flows | ✅      | 14.04.2025 | 14.04.2025      | 2 Hrs        |
+| Infrastructure Documentation     | Started documenting the system in Markdown                               | Includes network, ECS, RDS, and automation flows | 💡      | --- | ---      | ---        |
 
 ### Daily Log 14.04.2025 - Summary
 
@@ -88,7 +88,7 @@ Updated the Lambda snapshot script from last week to:
 
 ---
 
-#### ✅ **Documentation Kick-off**
+#### 💡 **Documentation Kick-off**
 
 Began Markdown documentation including:
 - Terraform file overview (e.g., VPC, ECS, RDS, IAM, Lambda)
@@ -110,7 +110,7 @@ A very productive week compressed into a single day of intense work. I implement
 | SNS alert email confirmation       | Verified email integration with CloudWatch alarms           | ✅      | 14.04.2025       | 1 Hrs       |
 | ECR lifecycle policy               | Cleanup rules for old images + untagged images              | ✅      | 14.04.2025       | 1.5 Hrs     |
 | RDS snapshot cleanup Lambda logic  | Extended backup solution to include deletion of old backups | ✅      | 14.04.2025       | 1.5 Hrs     |
-| Started Markdown documentation     | Wrote intro + file structure + automation explanation       | ✅      | 14.04.2025       | 2 Hrs       |
+| Started Markdown documentation     | Wrote intro + file structure + automation explanation       | 💡      | ---              | ---         |
 
 ---
 
@@ -119,7 +119,7 @@ A very productive week compressed into a single day of intense work. I implement
 - ✅ SNS notifications now trigger successfully via email.
 - ✅ ECR lifecycle rule ensures efficient image retention.
 - ✅ RDS backups now include cleanup automation.
-- ✅ Project documentation initiated in Markdown format.
+- 💡 Project documentation initiated in Markdown format.
 
 ---
 
