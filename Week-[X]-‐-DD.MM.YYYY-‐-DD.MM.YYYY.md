@@ -3,7 +3,7 @@
 ## Week [X] - DD.MM.YYYY ‐ DD.MM.YYYY - Task list
 | Task                                                           | Description                                                               | Notes                                    | Status | Start Date | Completion Date | Hours Needed  |
 |----------------------------------------------------------------|---------------------------------------------------------------------------|------------------------------------------|--------|------------|-----------------|---------------|
-| [Task title]                                                   | [Short task summary]                                                      | [Any additional remarks]                 | [✅/🛠️/❌/⏩] | [DD.MM.YYYY] | [DD.MM.YYYY]   | [X Hrs]        |
+| [Task title]                                                   | [Short task summary]                                                      | [Any additional remarks]                 | [✅/🛠️/❌/⏩/🔁/💡] | [DD.MM.YYYY] | [DD.MM.YYYY]   | [X Hrs]        |
 | ...                                                            | ...                                                                       | ...                                      |        |            |                 |               |
 
 ---
