@@ -19,6 +19,8 @@ The concept of the project is pretty easy and simple to understand. A GitHub act
 
 ### [Project Concept - Terraform Dependency Graphic](https://github.com/Campus-Castolo/m300/wiki/Project-Concept-%E2%80%90-Terraform-Depenency-Graphic)
 
+### [Project Concept - Security Aspect](https://github.com/Campus-Castolo/m300/wiki/Project-Concept-%E2%80%90-Security-Aspects)
+
 ## Assessment
 
 ### [Assessment - Competencymatrix](https://github.com/Campus-Castolo/m300/wiki/Assessment-%E2%80%90-Competency-Matrix)
