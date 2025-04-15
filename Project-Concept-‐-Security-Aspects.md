@@ -1,4 +1,36 @@
 ```mermaid
+graph TD
+  A[Security Concept Overview]
+
+  A --> IAM[Identity & Access Management]
+  IAM --> IAM_Role[aws_iam_role.ecs_task_role]
+  IAM --> IAM_ENI[aws_iam_policy.ec2_network_interface_management]
+  IAM --> IAM_Benefit[✓ Least Privilege Enforcement]
+
+  A --> NetSec[Network Security]
+  NetSec --> SG[aws_security_group.*]
+  NetSec --> Subnets[aws_subnet.public / private]
+  NetSec --> Net_Benefit[✓ Zero Trust Segmentation]
+
+  A --> DataSec[Data Protection]
+  DataSec --> RDS_Enc[aws_db_instance.main + aws_kms_key.rds_encryption_key]
+  DataSec --> Lambda_Policy[aws_iam_policy.lambda_rds_backup_policy]
+  DataSec --> Data_Benefit[✓ Confidentiality & Snapshot Integrity]
+
+  A --> Observability[Monitoring & Logging]
+  Observability --> CW_Logs[aws_cloudwatch_log_group.ecs_logs]
+  Observability --> Alarms[aws_cloudwatch_metric_alarm.high_cpu + aws_sns_topic.alerts]
+  Observability --> Obs_Benefit[✓ Real-Time Monitoring & Alerts]
+
+  A --> Secrets[Secrets & Config Management]
+  Secrets --> SSM[data.aws_ssm_parameter.db_password]
+  Secrets --> NoTfvars[No Secrets in terraform.tfvars]
+  Secrets --> Secret_Benefit[✓ Encrypted Runtime Credentials]
+
+  A --> TerraformState[Terraform State Security]
+  TerraformState --> GitIgnore[.gitignore Excludes Sensitive Files]
+  TerraformState --> RemoteState[S3 + DynamoDB Backend]
+```
 
 graph TD
   A[Security Concept Overview]
