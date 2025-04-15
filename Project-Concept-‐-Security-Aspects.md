@@ -1,3 +1,37 @@
+```mermaid
+
+graph TD
+  A[Security Concept Overview]
+
+  A --> IAM[Identity & Access Management]
+  IAM --> IAM_Role[ECS Task Role with Scoped Policies]
+  IAM --> IAM_ENI[ENI IAM Policy]
+  IAM --> IAM_Benefit[✓ Least Privilege Enforcement]
+
+  A --> NetSec[Network Security]
+  NetSec --> SG[Security Groups with Default Deny]
+  NetSec --> Subnets[Public/Private Subnet Isolation]
+  NetSec --> Net_Benefit[✓ Zero Trust Segmentation]
+
+  A --> DataSec[Data Protection]
+  DataSec --> RDS_Enc[RDS Encrypted with KMS]
+  DataSec --> Lambda_Policy[Minimal Lambda IAM Role]
+  DataSec --> Data_Benefit[✓ Confidentiality & Snapshot Integrity]
+
+  A --> Observability[Monitoring & Logging]
+  Observability --> CW_Logs[CloudWatch Logs (14d Retention)]
+  Observability --> Alarms[SNS Alerts on CPU/Failures]
+  Observability --> Obs_Benefit[✓ Real-Time Monitoring & Alerts]
+
+  A --> Secrets[Secrets & Config Management]
+  Secrets --> SSM[Secrets from SSM Parameter Store]
+  Secrets --> NoTfvars[No Secrets in tfvars]
+  Secrets --> Secret_Benefit[✓ Encrypted Runtime Credentials]
+
+  A --> TerraformState[Terraform State Security]
+  TerraformState --> GitIgnore[.gitignore Excludes Sensitive Files]
+  TerraformState --> RemoteState[Planned S3 + DynamoDB Backend]
+```
 
 # 🔐 Updated Security Concept – Hardened Terraform-Based AWS Infrastructure
 
