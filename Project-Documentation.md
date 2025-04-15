@@ -2,9 +2,9 @@
 
 ## Project Idea
 
-### [Project Idea - ECS/EKS]()
-### [Project Idea - Multicloud]()
-### [Project Idea - Hybrid Architecture]
+### [Project Idea - ECS/EKS](https://github.com/Campus-Castolo/m300/wiki/Project-Idea-%E2%80%90-EKS-ECS)
+### [Project Idea - Multicloud](https://github.com/Campus-Castolo/m300/wiki/Project-Idea-%E2%80%90-Multi-Cloud)
+### [Project Idea - Hybrid Architecture](https://github.com/Campus-Castolo/m300/wiki/Project-Idea-%E2%80%90-Hybrid-Architecture)
 
 ## Cloud Provider
 I have chosen to go with my to go, cloud provider Amazon Web Services. This is not only because I'm more familiarized with the provider but also its already provided by the school in the form of a learner lab enviornment.
