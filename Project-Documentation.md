@@ -7,3 +7,8 @@ The Project, while not being the most interesting of all, is the one that is mos
 ### [Project Idea - EKS/ECS](https://github.com/Campus-Castolo/m300/wiki/Project-Idea-%E2%80%90-EKS-ECS)
 ### [Project Idea - Multi Cloud](https://github.com/Campus-Castolo/m300/wiki/Project-Idea-%E2%80%90-Multi-Cloud)
 ### [Project Idea - Hybrid Architecture](https://github.com/Campus-Castolo/m300/wiki/Project-Idea-%E2%80%90-Hybrid-Architecture)
+
+## Cloud Provider
+The Chosen cloud provider is AWS, because it was simple, since AWS is already generously provided by the school. See more down below what made this choice definitive.
+
+### [Cloud Provider - Choice]()
