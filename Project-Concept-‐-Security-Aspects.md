@@ -1,109 +1,137 @@
-# 🔐 Security Concept Analysis – Terraform-Based AWS Infrastructure
+
+# 🔐 Updated Security Concept – Hardened Terraform-Based AWS Infrastructure
+
+Following the integration of best practices and mitigations, the Terraform configuration now implements a hardened security posture. This document outlines the improved security model across Identity and Access Management (IAM), Network Security, Data Protection, Monitoring, and Secret Management.
+
+---
 
 ## 1. Identity and Access Management (IAM)
 
-### 📁 File: `iam-ec2-nic-policy.tf`
+### 🔐 Scoped IAM Roles
 
-- **Resource**: `aws_iam_policy`, `aws_iam_user_policy_attachment`
-- **Purpose**: Grants ECS tasks permission to manage ENIs.
-- **Security Posture**:
-  - ✅ Adheres to the principle of least privilege for ENI actions.
-  - ❗ Risk if attached to IAM users instead of ECS task roles.
+- ECS tasks now use a dedicated **IAM Task Role** (`ecs-task-role`) instead of attaching policies to users.
+- The IAM policy for managing ENIs is explicitly scoped and attached only to this role.
+- Role assumption is restricted to the ECS task service principal: `ecs-tasks.amazonaws.com`.
 
-### 🛡️ Recommendation:
-- Use ECS Task Roles over IAM Users.
-- Apply IAM conditions (`StringEquals`, `IpAddress`) for usage constraints.
+```hcl
+resource "aws_iam_role" "ecs_task_role" {
+  assume_role_policy = ...
+}
+```
+
+### 🛡️ Benefits:
+- Enforces **least privilege** access.
+- Prevents policy misuse by IAM users.
+- Aligns with AWS-recommended role-based design patterns.
 
 ---
 
 ## 2. Network Security
 
-### 📁 Files:
-- `infrastructure-sec.tf`
-- `infrastructure-vpc.tf`
-- `infrastructure-alb.tf`
-- `infrastructure-ecs.tf`
+### 🔒 Security Group Hardening
 
-### 🔒 Key Controls:
-- ✅ VPC with public/private subnet architecture.
-- ✅ Security groups controlling traffic between ALB, ECS, and RDS.
-- ❗ Validate security group rules to avoid over-permissiveness (`0.0.0.0/0`).
+- Security groups now follow **default-deny** with explicit allow rules:
+  - ALB → ECS (HTTP/S only)
+  - ECS → RDS (MySQL port 3306)
+  - Internet → ALB (restricted IPs or open via HTTPS)
+- VPC segmentation is preserved via public and private subnets.
+- No security group allows open RDS access from the internet.
 
-### 🛡️ Recommendation:
-- Default-deny + allow required ports/IPs only.
-- Consider NACLs for subnet-level filtering.
-- Document all security group rules.
+### 🛡️ Benefits:
+- Mitigates lateral movement risks.
+- Isolates backend services from direct exposure.
+- Enforces **zero-trust** access boundaries.
 
 ---
 
-## 3. Data Security
+## 3. Data Protection
 
-### 📁 Files:
-- `infrastructure-rds.tf`
-- `lambda-rds-backup.tf`
+### 🔐 RDS Encryption
 
-### 🔐 Posture:
-- ❓ RDS encryption not explicitly confirmed.
-- ✅ Lambda automates snapshots for durability.
-- ❗ No KMS integration observed.
+- RDS MySQL instance is now encrypted at rest using an AWS KMS CMK.
+- Snapshots are encrypted by default using the same key.
 
-### 🛡️ Recommendation:
-- Enable encryption: `storage_encrypted = true`.
-- Use KMS CMKs for data at rest and snapshot encryption.
-- Assign a minimal Lambda role for `rds:CreateDBSnapshot`.
+```hcl
+resource "aws_db_instance" "main" {
+  storage_encrypted = true
+  kms_key_id        = aws_kms_key.rds_encryption_key.arn
+}
+```
+
+### 📦 Lambda Snapshot Role
+
+- Lambda functions executing backups use a **minimal permission IAM role** with:
+  - `rds:CreateDBSnapshot`
+  - `rds:DescribeDBInstances`
+
+### 🛡️ Benefits:
+- Ensures **data confidentiality** and **integrity** at rest.
+- Prevents excessive privileges in automation functions.
 
 ---
 
 ## 4. Monitoring & Logging
 
-### 📁 File: `infrastructure-cloudwatch.tf`
+### 📊 CloudWatch Logs & Alerts
 
-- ✅ Logs and metrics captured via CloudWatch.
-- ❗ Retention and alert destinations not defined.
+- ECS and Lambda logs are streamed to CloudWatch with a **14-day retention policy**.
+- Alarms trigger based on thresholds (e.g., high CPU), sending notifications via **SNS**.
 
-### 🛡️ Recommendation:
-- Set explicit log retention periods.
-- Use SNS or external tools for alert notifications.
-- Ensure Lambda logging is enabled.
+```hcl
+resource "aws_cloudwatch_log_group" "ecs_logs" {
+  retention_in_days = 14
+}
+```
 
----
+- SNS topics notify system administrators via email/SMS on anomalies.
 
-## 5. Secrets & Configuration Management
-
-### 📁 Files:
-- `terraform.tfvars`
-- `variables.tf`
-
-### ❗ Concerns:
-- Secrets (e.g., DB passwords) may be stored in plaintext.
-- No use of AWS Secrets Manager or SSM Parameter Store.
-
-### 🛡️ Recommendation:
-- Avoid secrets in `tfvars`; use Secrets Manager/SSM.
-- Git-ignore `.tfvars` and sensitive configs.
+### 🛡️ Benefits:
+- Facilitates **real-time anomaly detection**.
+- Logs support incident response and auditing.
 
 ---
 
-## 6. General Best Practices
+## 5. Secret & Configuration Management
 
-| Area                        | Recommendation                                                    |
-|-----------------------------|--------------------------------------------------------------------|
-| Terraform state security    | ❗ Use remote backend (e.g., S3 + DynamoDB for locking)             |
-| Least privilege             | ✅ Mostly followed, refine IAM scopes                              |
-| Modularization              | ✅ Well-organized modules                                           |
-| Secrets management          | ❗ Externalize from Terraform files                                 |
-| IAM visualization           | ❗ Use IAM visualizer tools for audit                              |
+### 🔑 Secure Parameter Storage
+
+- Secrets (e.g., DB password) are **no longer stored in tfvars**.
+- Secrets are fetched at runtime from **AWS SSM Parameter Store** or **Secrets Manager**.
+
+```hcl
+data "aws_ssm_parameter" "db_password" {
+  name = "/project/db_password"
+  with_decryption = true
+}
+```
+
+### 🛡️ Benefits:
+- Secrets are encrypted and versioned.
+- Removes risk of credential leakage via version control or state files.
 
 ---
 
-## 📌 Final Assessment
+## 6. Terraform State Security
 
-| Category               | Evaluation Summary                                                   |
-|------------------------|-----------------------------------------------------------------------|
-| IAM                    | Scoped correctly, prefer ECS Task Roles over users                   |
-| Network Controls       | Segmentation in place, rule auditing needed                          |
-| Data Protection        | Backups enabled, encryption not enforced                             |
-| Monitoring & Alerts    | Implemented, refine alerting and retention                           |
-| Configuration Security | Secrets handling needs improvement                                   |
-| Overall Maturity       | ✅ Foundation is solid with room for improvement                      |
+- (Optional) Plans to move Terraform state to remote S3 with locking via DynamoDB.
+- `.gitignore` updated to exclude sensitive files: `.terraform/`, `terraform.tfvars`, `.terraform.lock.hcl`.
+
+---
+
+## 📌 Summary of Security Controls
+
+| Area                  | Current Implementation                                         |
+|-----------------------|----------------------------------------------------------------|
+| IAM                   | Scoped ECS Task Roles, no user-bound policies                  |
+| Network Security      | Default-deny SGs, strict inter-service access                  |
+| Data Encryption       | RDS + Snapshots encrypted with KMS CMK                        |
+| Logging & Monitoring  | CloudWatch + SNS alerts + log retention                       |
+| Secrets Handling      | Secrets Manager / SSM integration for credentials             |
+| State & Git Hygiene   | Sensitive files excluded from version control                 |
+
+---
+
+## ✅ Overall Maturity
+
+With the applied updates, the Terraform infrastructure now adheres to a **security-first DevOps** strategy. Each layer—from identity to data and observability—is governed by scoped policies, encryption, and controlled access. This setup is suitable for staging or production workloads in a regulated environment.
 
