@@ -23,7 +23,7 @@ This document describes the logical and physical network topology of the Terrafo
 ```mermaid
 flowchart TD
     IGW[Internet Gateway] --> ALB[Application Load Balancer]
-    ALB --> ECS[ECS Fargate (Public Subnets)]
+    ALB --> ECS[ECS Fargate - Public Subnets]
     ECS --> RDS[(RDS MySQL - Private Subnets)]
     ECS --> CloudWatch
     Lambda[Lambda Snapshot Automation] --> RDS
