@@ -15,3 +15,5 @@ I have chosen to go with my to go, cloud provider Amazon Web Services. This is n
 The concept of the project is pretty easy and simple to understand. A GitHub action workflow is implemented, that will trigger on push to main branch. This GitHub action workflow will then begin building and semantically tag, based on git tag, a docker image and push it to Amazon Web Services Elastic Container Repository (AWS ECR). Then the cloud infrastructure will get provisioned by deploying Terraform on the AWS tenant.
 
 ### [Project Concept - Autonomous CloudBased Application](https://github.com/Campus-Castolo/m300/wiki/Project-Concept-%E2%80%90-Autonomous-Cloud%E2%80%90Based-Application)
+
+### [Project Concept - Terraform Dependency Graphic](https://github.com/Campus-Castolo/m300/wiki/Project-Concept-%E2%80%90-Terraform-Depenency-Graphic)
