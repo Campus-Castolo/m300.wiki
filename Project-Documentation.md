@@ -8,6 +8,11 @@ The Project, while not being the most interesting of all, is the one that is mos
 ### [Project Idea - Multi Cloud](https://github.com/Campus-Castolo/m300/wiki/Project-Idea-%E2%80%90-Multi-Cloud)
 ### [Project Idea - Hybrid Architecture](https://github.com/Campus-Castolo/m300/wiki/Project-Idea-%E2%80%90-Hybrid-Architecture)
 
+## Project Conceptulisation
+The concept of the project is pretty easy and simple to understand. A GitHub action workflow is implemented, that will trigger on `push` to `main` branch. This GitHub action workflow will then begin building and semantically tag, based on git tag, a docker image and push it to Amazon Web Services Elastic Container Repository (AWS ECR). Then the cloud infrastructure will get provisioned by deploying Terraform on the AWS tenant.
+
+### [Project Conceptulisation - AWS ECR]()
+
 ## Cloud Provider
 The Chosen cloud provider is AWS, because it was simple, since AWS is already generously provided by the school. See more down below what made this choice definitive.
 
