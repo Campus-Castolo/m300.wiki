@@ -35,6 +35,9 @@ ECR | Docker image registry with version tracking
 ✅ Snapshot executions monitored via Lambda metrics</p>
 <hr>
 <h2>6. CI/CD Workflow with Semantic Versioning</h2>
+
+![image](https://github.com/user-attachments/assets/ff67435f-c7c8-4918-a05e-8a19ff6ea827)
+
 <h3>🛠️ GitHub Actions Pipeline</h3>
 <ul>
 <li>
