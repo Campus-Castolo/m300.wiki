@@ -61,7 +61,7 @@ curl -I http://ecs-alb-729435232.eu-central-1.elb.amazonaws.com/
 ### 🧪 ECS ↔ RDS Private Connectivity Test
 
 ```bash
-# From within ECS container shell (via Exec or SSH-enabled task):
+# From within and EC2 Test Instance shell (via Exec or SSH-enabled task):
 nc -vz <rds-endpoint> 3306
 ```
 
