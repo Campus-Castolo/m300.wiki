@@ -2,7 +2,7 @@
 
 ## Project Ideas
 Out of all my project ideas, I choose project idea number 1 because:
-The Project, while not being the most interesting of all, is the one that is most feasable in AWS learner lab. Also it is a good starting point and encompasses all of the Advanced points highlighted in the [competencymatrix]()
+The Project, while not being the most interesting of all, is the one that is most feasable in AWS learner lab. Also it is a good starting point and encompasses all of the Advanced points highlighted in the [competencymatrix](https://gitlab.com/ch-tbz-it/Stud/m300/m300-bivo2021/-/blob/main/Kompetenzmatrix.md)
 
 ### [Project Idea - EKS/ECS](https://github.com/Campus-Castolo/m300/wiki/Project-Idea-%E2%80%90-EKS-ECS)
 ### [Project Idea - Multi Cloud](https://github.com/Campus-Castolo/m300/wiki/Project-Idea-%E2%80%90-Multi-Cloud)
