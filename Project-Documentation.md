@@ -1,6 +1,7 @@
 # Project Documentation
 
 ## Project Idea
+I went with the first idea out of the three. I choose it because of its feasibility in the AWS learner lab enviornment, also I decided on using ECS over EKS.
 
 ### [Project Idea - ECS/EKS](https://github.com/Campus-Castolo/m300/wiki/Project-Idea-%E2%80%90-EKS-ECS)
 ### [Project Idea - Multicloud](https://github.com/Campus-Castolo/m300/wiki/Project-Idea-%E2%80%90-Multi-Cloud)
