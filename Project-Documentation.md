@@ -28,3 +28,5 @@ The concept of the project is pretty easy and simple to understand. A GitHub act
 ## Assessment
 
 ### [Assessment - Competencymatrix](https://github.com/Campus-Castolo/m300/wiki/Assessment-%E2%80%90-Competency-Matrix)
+
+### [Assessment ‐ Current Assessment of Project](https://github.com/Campus-Castolo/m300/wiki/Assessment-%E2%80%90-Current-Assessment-of-Project)
