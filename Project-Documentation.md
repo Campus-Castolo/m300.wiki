@@ -26,7 +26,10 @@ The concept of the project is pretty easy and simple to understand. A GitHub act
 ### [Project Concept - Monitoring Concept](https://github.com/Campus-Castolo/m300/wiki/Project-Concept-%E2%80%90-Monitoring-Concept)
 
 ## Assessment
+These are documentary steps not really relevant to the overall project but helped with the documentation and served as a guideline for me.
 
 ### [Assessment - Competencymatrix](https://github.com/Campus-Castolo/m300/wiki/Assessment-%E2%80%90-Competency-Matrix)
 
 ### [Assessment ‐ Current Assessment of Project](https://github.com/Campus-Castolo/m300/wiki/Assessment-%E2%80%90-Current-Assessment-of-Project)
+
+### [Assessment - Advanced Actionplan](https://github.com/Campus-Castolo/m300/wiki/Assessment-%E2%80%90-Advanced-Actionplan)
