@@ -1,7 +1,7 @@
 
 # 🎓 Strict Competency Matrix Assessment – M300 Project
 
-This document outlines the strictly evaluated competency levels based on the M300 matrix, as reflected in your current Terraform-based cloud infrastructure project and associated documentation.
+This document outlines the strictly evaluated competency levels based on the M300 matrix, as reflected in my current Terraform-based cloud infrastructure project and associated documentation.
 
 ---
 
@@ -40,4 +40,4 @@ This assessment applies the M300 matrix strictly. "Advanced" is granted only if:
 - There is theoretical justification or architectural reasoning.
 
 To reach full advanced across all categories, see the companion document:
-[Advanced Action Plan]()
+[Advanced Action Plan](https://github.com/Campus-Castolo/m300/wiki/Assessment-%E2%80%90-Advanced-Actionplan)
