@@ -23,6 +23,8 @@ The concept of the project is pretty easy and simple to understand. A GitHub act
 
 ### [Project Concept - Networkdiagram + Connectivity Tests](https://github.com/Campus-Castolo/m300/wiki/Project-Concept-%E2%80%90-Network)
 
+### [Project Concept - Monitoring Concept](https://github.com/Campus-Castolo/m300/wiki/Project-Concept-%E2%80%90-Monitoring-Concept)
+
 ## Assessment
 
 ### [Assessment - Competencymatrix](https://github.com/Campus-Castolo/m300/wiki/Assessment-%E2%80%90-Competency-Matrix)
