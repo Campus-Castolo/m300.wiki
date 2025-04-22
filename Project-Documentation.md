@@ -32,6 +32,10 @@ Only the necessary steps to deploy the project on AWS, such as Workflow, Terrafo
 
 ### [Deployment - Project Deployment](https://github.com/Campus-Castolo/m300/wiki/Deployment-%E2%80%90-Project-Deployment)
 
+## Reflection
+
+### [Reflection - Project Reflection](https://github.com/Campus-Castolo/m300/wiki/Assessment-%E2%80%90-Reflection)
+
 ## Assessment
 These are documentary steps not really relevant to the overall project but helped with the documentation and served as a guideline for me.
 
