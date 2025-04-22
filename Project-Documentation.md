@@ -27,6 +27,11 @@ The concept of the project is pretty easy and simple to understand. A GitHub act
 
 ### [Project Concept - Error Handling & Analysis](https://github.com/Campus-Castolo/m300/wiki/Project-Concept-%E2%80%90-Error-Handling-&-Analysis)
 
+## Deployment
+Only the necessary steps to deploy the project on AWS, such as Workflow, Terraform and the appropriate commands and screenshots for evidence
+
+### [Deployment - Project Deployment](https://github.com/Campus-Castolo/m300/wiki/Deployment-%E2%80%90-Project-Deployment)
+
 ## Assessment
 These are documentary steps not really relevant to the overall project but helped with the documentation and served as a guideline for me.
 
