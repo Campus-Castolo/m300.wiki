@@ -30,7 +30,6 @@ To ensure errors are both machine- and human-readable, logs follow a structured 
 | Scenario | How to Simulate | Expected Error | Resolution |
 |----------|-----------------|----------------|------------|
 | **ECS Task Crash** | Manually stop ECS task or deploy container with faulty entrypoint | `CrashLoopBackOff` in ECS logs | Revert image version or fix entrypoint |
-| **RDS CPU Overload** | Connect via MySQL and run a long blocking query (`SELECT SLEEP(60)`) | CPU > 80%, delayed responses | Optimize queries or scale RDS |
 | **ALB Health Check Failure** | Temporarily stop ECS container or block port 80/443 | ALB shows "Unhealthy Targets", 5xx errors | Restart ECS task or adjust health check |
 
 📝 For each scenario:
