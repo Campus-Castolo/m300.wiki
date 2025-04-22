@@ -8,9 +8,9 @@ I went with the first idea out of the three. I choose it because of its feasibil
 ### [Project Idea - Hybrid Architecture](https://github.com/Campus-Castolo/m300/wiki/Project-Idea-%E2%80%90-Hybrid-Architecture)
 
 ## Cloud Provider
-I have chosen to go with my to go, cloud provider Amazon Web Services. This is not only because I'm more familiarized with the provider but also its already provided by the school in the form of a learner lab enviornment.
+I have chosen to go with my to go, cloud provider Amazon Web Services. This is not only because I'm more familiarized with the provider but also its already provided by the school in the form of a learner lab enviornment. Also midthrought the project I've switched to AWS Free tier account
 
-### [Cloud Provider]()
+### [Cloud Provider - Choice](https://github.com/Campus-Castolo/m300/wiki/Cloud-Provider-%E2%80%90-Choice)
 
 ## Project Concept
 The concept of the project is pretty easy and simple to understand. A GitHub action workflow is implemented, that will trigger on push to main branch. This GitHub action workflow will then begin building and semantically tag, based on git tag, a docker image and push it to Amazon Web Services Elastic Container Repository (AWS ECR). Then the cloud infrastructure will get provisioned by deploying Terraform on the AWS tenant.
