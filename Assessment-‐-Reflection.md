@@ -1,7 +1,3 @@
-Sure! Here's a **Reflection** based on everything I know about your M300 project and your experience:
-
----
-
 ## 🌱 **Project Reflection – M300**
 
 Throughout the course of the M300 project, I encountered a journey that challenged my technical knowledge, planning skills, and personal growth. What began as a structured assignment quickly evolved into a multifaceted experience that required initiative, adaptability, and reflection at every stage.
