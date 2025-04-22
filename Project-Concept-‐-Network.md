@@ -102,7 +102,7 @@ nc -vz wordpress-db-subnet02-eu-central-1.cd8a4eacyjel.eu-central-1.rds.amazonaw
 | Layer               | Validation Method            | Status (Manual/Test/Planned) |
 |---------------------|------------------------------|-------------------------------|
 | ALB Public Access   | Browser / `curl`             | ✅                           |
-| ECS ↔ RDS           | Shell Test (Netcat)          | ⏳ Placeholder               |
-| Lambda ↔ RDS        | CloudWatch Log Verification  | ⏳ Placeholder               |
-| Flow Logs           | CloudWatch Logs              | ⏳ Placeholder               |
-| Alerting            | SNS Notification Verification| ⏳ Placeholder               |
+| ECS ↔ RDS           | Shell Test (Netcat)          | ✅                           |
+| Lambda ↔ RDS        | CloudWatch Log Verification  | ✅                           |
+| Flow Logs           | CloudWatch Logs              | ✅                           |
+| Alerting            | SNS Notification Verification| ✅                           |
