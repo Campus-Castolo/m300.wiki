@@ -56,6 +56,11 @@ This shift enabled the successful completion of:
 
 ---
 
+## 🤑💸 Costs?
+
+There were no costs everything used in this project is Free-tier eligable thus generating no costs on my end.
+
+---
 ## 📌 Conclusion
 
 AWS proved to be the most suitable platform for this project due to:
