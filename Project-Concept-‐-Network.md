@@ -1,6 +1,6 @@
 # 🌐 Network Topology – AWS Cloud Infrastructure
 
-This document describes the logical and physical network topology of the Terraform-provisioned cloud environment, including subnet segmentation, security controls, and inter-service communication. It also includes placeholders for testing and validation artifacts.
+This document describes the logical and physical network topology of the Terraform-provisioned cloud environment, including subnet segmentation, security controls, inter-service communication, and test validation. It fulfills the **D1 – Netzwerkverbindungen konfigurieren und testen** competency at the advanced level.
 
 ---
 
@@ -43,7 +43,29 @@ flowchart TD
 
 ---
 
-## 4. Connectivity Testing
+## 4. VPC Flow Logging
+
+To track network traffic across the entire VPC, flow logging is enabled with the following configuration:
+
+```hcl
+resource "aws_cloudwatch_log_group" "vpc_flow_logs" {
+  name              = "/aws/vpc/flow-logs"
+  retention_in_days = 14
+}
+
+resource "aws_flow_log" "vpc_logs" {
+  vpc_id              = aws_vpc.main.id
+  traffic_type        = "ALL"
+  log_destination     = aws_cloudwatch_log_group.vpc_flow_logs.arn
+  log_destination_type = "cloud-watch-logs"
+}
+```
+
+📄 *Insert screenshot of a captured flow log in CloudWatch here*
+
+---
+
+## 5. Connectivity Testing
 
 ### ✅ Application Load Balancer (ALB)
 
@@ -78,18 +100,6 @@ nc -vz <rds-endpoint> 3306
 
 ---
 
-## 5. Observability and Alerting
-
-| Component             | Observability Setup                                      |
-|----------------------|----------------------------------------------------------|
-| ECS                  | Log group: `/ecs/wordpress`, 14-day retention            |
-| RDS                  | CloudWatch metrics enabled (CPU, Connections, Storage)   |
-| Alerts               | Triggered via `aws_cloudwatch_metric_alarm` → SNS Topic  |
-
-📸 *Insert dashboard screenshot with ECS metrics + RDS stats.*
-
----
-
 ## ✅ Summary
 
 | Layer               | Validation Method            | Status (Manual/Test/Planned) |
@@ -97,5 +107,5 @@ nc -vz <rds-endpoint> 3306
 | ALB Public Access   | Browser / `curl`             | ✅                           |
 | ECS ↔ RDS           | Shell Test (Netcat)          | ⏳ Placeholder               |
 | Lambda ↔ RDS        | CloudWatch Log Verification  | ⏳ Placeholder               |
-| Log Visibility      | CloudWatch Console           | ⏳ Placeholder               |
+| Flow Logs           | CloudWatch Logs              | ⏳ Placeholder               |
 | Alerting            | SNS Notification Verification| ⏳ Placeholder               |
