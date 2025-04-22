@@ -35,3 +35,5 @@ These are documentary steps not really relevant to the overall project but helpe
 ### [Assessment ‐ Current Assessment of Project](https://github.com/Campus-Castolo/m300/wiki/Assessment-%E2%80%90-Current-Assessment-of-Project)
 
 ### [Assessment - Advanced Actionplan](https://github.com/Campus-Castolo/m300/wiki/Assessment-%E2%80%90-Advanced-Actionplan)
+
+### [Assessment - Final Verdict](https://github.com/Campus-Castolo/m300/wiki/Assessment-%E2%80%90-Final-Verdict)
