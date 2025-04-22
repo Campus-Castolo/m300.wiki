@@ -105,4 +105,4 @@ nc -vz wordpress-db-subnet02-eu-central-1.cd8a4eacyjel.eu-central-1.rds.amazonaw
 | ECS ↔ RDS           | Shell Test (Netcat)          | ✅                           |
 | Lambda ↔ RDS        | CloudWatch Log Verification  | ✅                           |
 | Flow Logs           | CloudWatch Logs              | ✅                           |
-| Alerting            | SNS Notification Verification| ✅                           |
+
