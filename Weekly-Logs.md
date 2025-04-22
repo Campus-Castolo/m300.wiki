@@ -15,8 +15,8 @@
 ### [Week 7 ‐ 31.03.2025 ‐ 06.04.2025](https://github.com/Campus-Castolo/m300/wiki/Week-7-%E2%80%90-31.03.2025-%E2%80%90-06.04.2025)
 ### [Week 8 ‐ 07.04.2025 ‐ 13.04.2025](https://github.com/Campus-Castolo/m300/wiki/Week-8-%E2%80%90-07.04.2025-%E2%80%90-13.04.2025)
 ### [Week 9 ‐ 14.04.2025 ‐ 20.04.2025](https://github.com/Campus-Castolo/m300/wiki/Week-9-%E2%80%90-14.04.2025-%E2%80%90-20.04.2025)
-### [Week 10](https://github.com/Rayleeigh/m300/wiki/week-10)
-
+### [~~Week 10~~](https://github.com/Rayleeigh/m300/wiki/week-10)
+> finished full project + improvements and optimisations in week 9
 ---
 ## Navigation
 
