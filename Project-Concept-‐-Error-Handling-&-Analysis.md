@@ -62,7 +62,7 @@ To ensure errors are both machine- and human-readable, logs follow a structured 
    - Error is diagnosed
    - Fix is deployed (restart ECS, optimize DB, etc.)
 
-📸 *Insert email or SMS notification screenshot here*
+![image](https://github.com/user-attachments/assets/08b99405-9d8c-4cd1-95eb-81601a4a0469)
 
 ---
 
