@@ -41,13 +41,10 @@ To ensure errors are both machine- and human-readable, logs follow a structured 
 
 ## 📈 CloudWatch Evidence & Logs
 
-📸 *Insert screenshots or log exports from the `/ecs/wordpress` and `/aws/lambda/rds-backup` log groups.*
+![image](https://github.com/user-attachments/assets/4dbdef86-8d1a-4dd6-8a50-c38dcb3c6867)
 
-- Verify:
-  - ECS failure log
-  - RDS metric spike
-  - ALB 5xx surge
-- Ensure alarm triggers were recorded and timestamps align with error
+![image](https://github.com/user-attachments/assets/18b29e9d-a721-491f-af63-6cbd46b39f6a)
+
 
 ---
 
