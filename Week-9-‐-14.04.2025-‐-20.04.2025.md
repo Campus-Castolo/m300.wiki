@@ -1,142 +1,87 @@
-# Week 9 - 14.04.2025 ‐ 20.04.2025
+# Week 9 – 14.04.2025 ‐ 20.04.2025
 
-## Week 9 - 14.04.2025 ‐ 20.04.2025 - Task list
+## ✅ Week 9 - Task List
+
 | Task                                      | Description                                                           | Notes                                                  | Status | Start Date | Completion Date | Hours Needed  |
 |-------------------------------------------|-----------------------------------------------------------------------|---------------------------------------------------------|--------|------------|-----------------|---------------|
 | Confirm SNS Notifications for Alarms      | Test and verify SNS integration for CloudWatch alerts                 | Verified with email and logs                            | ✅      | 14.04.2025 | 14.04.2025      | 1 Hrs         |
 | Add ECR Lifecycle Policy                  | Automatically clean up old images from ECR                            | Keep 3 recent images + delete untagged                  | ✅      | 14.04.2025 | 14.04.2025      | 1.5 Hrs       |
 | Add RDS Snapshot Cleanup Automation       | Prevent excessive snapshot accumulation                              | Keep recent backups only                               | ✅      | 14.04.2025 | 14.04.2025      | 1.5 Hrs       |
-| Begin System Documentation                | Started creating Markdown-based documentation for infrastructure     | Includes structure overview, goals, and components      | 💡      | 14.04.2025 | ---      | ---       |
+| Complete System Documentation             | Markdown-based documentation of entire infrastructure stack           | Includes all modules, diagrams & final remarks          | ✅      | 14.04.2025 | 16.04.2025      | 3 Hrs         |
+| ✅ Finalize Entire Project                | Final review, polish, decommission resources                          | Project officially completed on Wednesday               | ✅      | 14.04.2025 | 16.04.2025      | 0.5 Hrs       |
 
 ---
 
-## Daily Log 14.04.2025
+## 📅 Daily Log – 14.04.2025
 
-### Daily Log 14.04.2025 - Activity
 | Task                             | Description                                                              | Notes                                            | Status | Start Date | Completion Date | Hours Needed |
 |----------------------------------|--------------------------------------------------------------------------|--------------------------------------------------|--------|------------|-----------------|--------------|
 | SNS Alert + Email Notification   | Connected CloudWatch Alarms to SNS with email alerting                   | Confirmed working alert with test alarm          | ✅      | 14.04.2025 | 14.04.2025      | 1 Hrs        |
 | ECR Lifecycle Policy             | Created cleanup rules to manage Docker image retention                   | Applied to `m300` repo, tested via image push    | ✅      | 14.04.2025 | 14.04.2025      | 1.5 Hrs      |
 | RDS Snapshot Cleanup Lambda      | Extended backup Lambda to delete older snapshots                         | Ensures no long-term storage bloat               | ✅      | 14.04.2025 | 14.04.2025      | 1.5 Hrs      |
-| Infrastructure Documentation     | Started documenting the system in Markdown                               | Includes network, ECS, RDS, and automation flows | 💡      | --- | ---      | ---        |
-
-### Daily Log 14.04.2025 - Summary
-
-**Massive progress today!**  
-I finished three important backend automation tasks **and** began documenting the infrastructure.
+| Documentation Kick-off           | Started documenting the system in Markdown                               | Includes structure, AWS modules, and automation  | 💡      | 14.04.2025 | ---             | ---          |
 
 ---
 
-#### ✅ **SNS Notifications**
-Tested and confirmed CloudWatch alarms now trigger SNS topics, which send emails to subscribed recipients. Alerts are visible in both **AWS Console** and **email inbox**, ensuring timely monitoring feedback.
+## 📅 Daily Log – 16.04.2025
+
+| Task                      | Description                                                                     | Notes                                                 | Status | Start Date | Completion Date | Hours Needed |
+|---------------------------|---------------------------------------------------------------------------------|--------------------------------------------------------|--------|------------|-----------------|--------------|
+| Complete Documentation    | Finalized Markdown docs for infrastructure, logic, and Terraform modules       | Includes diagrams, ECS flow, RDS setup, IAM, etc.     | ✅      | 14.04.2025 | 16.04.2025      | 3 Hrs        |
+| Finalize Project           | Final polish, backups, and documentation wrap-up                              | Project officially completed                           | ✅      | 14.04.2025 | 16.04.2025      | 0.5 Hrs      |
 
 ---
 
-#### ✅ **ECR Lifecycle Policy**
+## ✍️ Daily Summary – 14.04.2025
 
-Added this block in `infrastructure-ecr.tf`:
-
-```hcl
-# Lifecycle Policy: Keep 3 most recent tagged images, delete untagged and old ones
-resource "aws_ecr_lifecycle_policy" "m300_policy" {
-  repository = aws_ecr_repository.m300.name
-
-  policy = jsonencode({
-    rules = [
-      {
-        rulePriority = 1
-        description  = "Expire untagged images"
-        selection = {
-          tagStatus     = "untagged"
-          countType     = "imageCountMoreThan"
-          countNumber   = 1
-        }
-        action = {
-          type = "expire"
-        }
-      },
-      {
-        rulePriority = 2
-        description  = "Keep only 3 recent tagged images"
-        selection = {
-          tagStatus     = "tagged"
-          countType     = "imageCountMoreThan"
-          countNumber   = 3
-          tagPrefixList = ["latest"]
-        }
-        action = {
-          type = "expire"
-        }
-      }
-    ]
-  })
-}
-```
-
-Results:  
-- Untagged images are cleaned if more than 1 exist.
-- Only 3 `latest` images are retained, keeping the repo clean.
+**Massive progress day.**  
+I completed three core automation tasks (SNS alerts, ECR cleanup, RDS retention) and laid the foundation for project documentation. These were key for transitioning the project into a **maintainable and explainable** state.
 
 ---
 
-#### ✅ **RDS Snapshot Cleanup**
+## ✍️ Daily Summary – 16.04.2025
 
-Updated the Lambda snapshot script from last week to:
-- Query all existing snapshots.
-- Automatically delete ones beyond a set threshold (e.g., oldest beyond 5).
-- Maintain tagged metadata per snapshot for auditability.
+**Project completed.**  
+All documentation was finalized, infrastructure was reviewed and polished, and the last bits of automation were tested. The entire M300 project is now officially complete and decommissioned. All Terraform modules, Lambda logic, CloudWatch, RDS, ECS, and ECR components are clean, secured, and documented.
 
 ---
 
-#### 💡 **Documentation Kick-off**
-
-Began Markdown documentation including:
-- Terraform file overview (e.g., VPC, ECS, RDS, IAM, Lambda)
-- Explanation of automation tools used (Lifecycle, Lambda, CloudWatch)
-- Diagrams & flowcharts to be added later (planned for next week)
-
----
-
-## Weekly Summary - 14.04.2025 - 20.04.2025
-
-A very productive week compressed into a single day of intense work. I implemented long-term ECR and RDS lifecycle management, verified alarm systems via SNS/email, and began building clean documentation for the entire infrastructure. This marks a shift from only building systems to maintaining and explaining them clearly.
-
----
-
-### Weekly Summary - 14.04.2025 - 20.04.2025 - Activity
+## 📌 Weekly Summary – 14.04.2025 – 20.04.2025
 
 | Task                               | Description                                                 | Status | Completion Date | Hours Spent |
 |------------------------------------|-------------------------------------------------------------|--------|------------------|-------------|
 | SNS alert email confirmation       | Verified email integration with CloudWatch alarms           | ✅      | 14.04.2025       | 1 Hrs       |
 | ECR lifecycle policy               | Cleanup rules for old images + untagged images              | ✅      | 14.04.2025       | 1.5 Hrs     |
 | RDS snapshot cleanup Lambda logic  | Extended backup solution to include deletion of old backups | ✅      | 14.04.2025       | 1.5 Hrs     |
-| Started Markdown documentation     | Wrote intro + file structure + automation explanation       | 💡      | ---              | ---         |
+| Finalized Markdown documentation   | Wrote intro, file structure, automation & monitoring docs    | ✅      | 16.04.2025       | 3 Hrs       |
+| Project officially closed          | Reviewed, wrapped up, and marked project as complete         | ✅      | 16.04.2025       | 0.5 Hrs     |
 
 ---
 
-### Weekly Summary - 14.04.2025 - 20.04.2025 - Weekly Results
+## ✅ Weekly Results
 
-- ✅ SNS notifications now trigger successfully via email.
-- ✅ ECR lifecycle rule ensures efficient image retention.
-- ✅ RDS backups now include cleanup automation.
-- 💡 Project documentation initiated in Markdown format.
-
----
-
-### Weekly Summary - 14.04.2025 - 20.04.2025 - Problems
-
-- ECR lifecycle policies took hours to reflect — requires patience.
-- Needed to manually delete old Lambda zips during testing for updates.
-- Initially too broad a filter in snapshot cleanup — refined to `rayan`-tagged backups only.
+- 📩 **SNS Notifications:** Confirmed working via test alarms + email alerts.
+- 🧹 **ECR Lifecycle:** Old and untagged images now cleaned up automatically.
+- 🗑️ **RDS Cleanup:** Lambda now deletes old snapshots to prevent cost bloat.
+- 📘 **Documentation:** All key components documented. Clean, complete, and usable as a reference.
+- 🏁 **M300 Project Completed.** All infrastructure has been decommissioned and archived.
 
 ---
 
-### Weekly Summary - 14.04.2025 - 20.04.2025 - Open Questions
+## ⚠️ Problems Faced
 
-- How to best **visualize infrastructure** for inclusion in the documentation (draw.io? hand-drawn then digitized?)
-- Should lifecycle cleanup be extended to include **S3** and **CloudWatch logs** eventually?
-- Do I create a **GitHub wiki or separate readme folders** for documenting modules?
+- ECR lifecycle policies took time to propagate; results weren’t instant.
+- Had to delete old Lambda zip deployments manually during testing.
+- Initial snapshot filter was too aggressive—refined it to target only `rayan`-tagged snapshots.
 
 ---
 
-###### last revised on 14.04.2025
+## ❓ Open Questions
+
+- Should lifecycle cleanup be extended to include **CloudWatch logs** or **S3** objects?
+- What's the best tool for final infrastructure diagram visuals? (draw.io, Lucidchart, etc.)
+- Should I host the documentation as a static site (e.g., MkDocs or GitHub Pages)?
+
+---
+
+###### ✔ Last updated: 22.04.2025
