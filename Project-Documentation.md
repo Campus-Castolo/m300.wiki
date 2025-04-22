@@ -25,6 +25,8 @@ The concept of the project is pretty easy and simple to understand. A GitHub act
 
 ### [Project Concept - Monitoring Concept](https://github.com/Campus-Castolo/m300/wiki/Project-Concept-%E2%80%90-Monitoring-Concept)
 
+### [Project Concept - Error Handling & Analysis](https://github.com/Campus-Castolo/m300/wiki/Project-Concept-%E2%80%90-Error-Handling-&-Analysis)
+
 ## Assessment
 These are documentary steps not really relevant to the overall project but helped with the documentation and served as a guideline for me.
 
