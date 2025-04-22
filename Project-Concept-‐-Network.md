@@ -61,8 +61,6 @@ resource "aws_flow_log" "vpc_logs" {
 }
 ```
 
-📄 *Insert screenshot of a captured flow log in CloudWatch here*
-
 ---
 
 ## 5. Connectivity Testing
@@ -76,7 +74,7 @@ resource "aws_flow_log" "vpc_logs" {
 curl -I http://ecs-alb-729435232.eu-central-1.elb.amazonaws.com/
 ```
 
-📸 *Insert screenshot of browser output or terminal curl result here.*
+![image](https://github.com/user-attachments/assets/888d3f26-bdf8-476b-9eab-6a6c8fa881d0)
 
 ---
 
@@ -84,10 +82,9 @@ curl -I http://ecs-alb-729435232.eu-central-1.elb.amazonaws.com/
 
 ```bash
 # From within ECS container shell (via Exec or SSH-enabled task):
-nc -vz <rds-endpoint> 3306
+nc -vz wordpress-db-subnet02-eu-central-1.cd8a4eacyjel.eu-central-1.rds.amazonaws.com 3306
 ```
-
-📸 *Insert screenshot or logs confirming successful connection.*
+![image](https://github.com/user-attachments/assets/81a50433-cb24-47e0-a496-848d18301770)
 
 ---
 
@@ -96,7 +93,7 @@ nc -vz <rds-endpoint> 3306
 - Review CloudWatch logs under `/aws/lambda/rds-backup`.
 - Confirm snapshot creation message and timestamp.
 
-📄 *Insert CloudWatch log snippet showing success message.*
+![image](https://github.com/user-attachments/assets/15b9a102-53e6-4281-9461-c0409a46ae49)
 
 ---
 
