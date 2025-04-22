@@ -8,7 +8,7 @@
 | Add ECR Lifecycle Policy                  | Automatically clean up old images from ECR                            | Keep 3 recent images + delete untagged                  | ✅      | 14.04.2025 | 14.04.2025      | 1.5 Hrs       |
 | Add RDS Snapshot Cleanup Automation       | Prevent excessive snapshot accumulation                              | Keep recent backups only                               | ✅      | 14.04.2025 | 14.04.2025      | 1.5 Hrs       |
 | Complete System Documentation             | Markdown-based documentation of entire infrastructure stack           | Includes all modules, diagrams & final remarks          | ✅      | 14.04.2025 | 16.04.2025      | 3 Hrs         |
-| ✅ Finalize Entire Project                | Final review, polish, decommission resources                          | Project officially completed on Wednesday               | ✅      | 14.04.2025 | 16.04.2025      | 0.5 Hrs       |
+| Finalize Entire Project                | Final review, polish, decommission resources                          | Project officially completed on Wednesday               | ✅      | 14.04.2025 | 16.04.2025      | 0.5 Hrs       |
 
 ---
 
