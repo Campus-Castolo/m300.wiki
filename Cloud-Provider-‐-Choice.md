@@ -84,7 +84,8 @@ To resolve this, the full infrastructure was redeployed in a **Free Tier–eligi
 | **VAT (8.1%)**             | **$1.74**    |
 | **Total Charged**          | **$23.17**   |
 
-📎 *Source: AWS Invoice EUINCH25-143453 – April 2025*
+![image](https://github.com/user-attachments/assets/d9b02955-44f5-47db-b4ad-fe022f2d3fad)
+
 
 ---
 
